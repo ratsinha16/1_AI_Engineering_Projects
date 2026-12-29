@@ -1,0 +1,13 @@
+
+.env
+*.key
+kaggle.json
+
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+*.pkl
+*.joblib
+
+data/raw/

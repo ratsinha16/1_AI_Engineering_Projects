@@ -1,0 +1,1201 @@
+customerID,tenure,Contract,InternetService,MonthlyCharges,TotalCharges,TechSupport,PaperlessBilling,Churn
+DEMO00000,6,Month-to-month,Fiber optic,95.35,572.1,Yes,Yes,No
+DEMO00001,56,One year,Fiber optic,51.87,2904.72,No,Yes,No
+DEMO00002,47,Two year,DSL,18.0,846.0,Yes,Yes,No
+DEMO00003,32,One year,Fiber optic,27.59,882.88,No,No,No
+DEMO00004,31,Two year,Fiber optic,104.12,3227.72,No,Yes,No
+DEMO00005,62,One year,Fiber optic,60.37,3742.94,Yes,No,No
+DEMO00006,6,Two year,DSL,51.98,311.88,Yes,Yes,No
+DEMO00007,50,Month-to-month,Fiber optic,109.42,5471.0,Yes,No,No
+DEMO00008,14,One year,Fiber optic,100.36,1405.04,No,Yes,Yes
+DEMO00009,6,Month-to-month,DSL,70.59,423.54,No,No,Yes
+DEMO00010,38,One year,DSL,62.96,2392.48,No,Yes,No
+DEMO00011,71,One year,Fiber optic,66.83,4744.93,No,Yes,No
+DEMO00012,53,Two year,Fiber optic,75.45,3998.85,No,No,No
+DEMO00013,55,Two year,DSL,108.4,5962.0,No,No,No
+DEMO00014,52,Month-to-month,Fiber optic,80.14,4167.28,No,No,No
+DEMO00015,57,One year,Fiber optic,87.42,4982.94,No,No,No
+DEMO00016,37,One year,Fiber optic,98.06,3628.22,Yes,Yes,No
+DEMO00017,9,Month-to-month,Fiber optic,41.93,377.37,No,No,No
+DEMO00018,61,Month-to-month,Fiber optic,88.12,5375.32,Yes,Yes,No
+DEMO00019,32,Month-to-month,Fiber optic,62.93,2013.76,Yes,Yes,Yes
+DEMO00020,36,One year,No,18.0,648.0,No,Yes,No
+DEMO00021,27,Month-to-month,Fiber optic,18.92,510.84,Yes,Yes,No
+DEMO00022,13,Two year,Fiber optic,45.57,592.41,Yes,Yes,Yes
+DEMO00023,67,Month-to-month,Fiber optic,82.75,5544.25,Yes,No,No
+DEMO00024,57,Two year,Fiber optic,72.73,4145.61,No,Yes,No
+DEMO00025,47,Month-to-month,DSL,74.42,3497.74,No,No,No
+DEMO00026,29,One year,Fiber optic,116.82,3387.78,Yes,Yes,No
+DEMO00027,60,Month-to-month,Fiber optic,39.54,2372.4,Yes,Yes,No
+DEMO00028,39,One year,No,69.34,2704.26,No,Yes,Yes
+DEMO00029,32,Two year,Fiber optic,77.31,2473.92,No,Yes,No
+DEMO00030,32,Two year,Fiber optic,52.33,1674.56,Yes,Yes,No
+DEMO00031,16,Two year,No,70.68,1130.88,No,No,No
+DEMO00032,6,Month-to-month,Fiber optic,31.6,189.6,No,Yes,Yes
+DEMO00033,40,Month-to-month,DSL,103.84,4153.6,Yes,Yes,No
+DEMO00034,64,Month-to-month,DSL,53.64,3432.96,No,No,No
+DEMO00035,4,Month-to-month,DSL,118.75,475.0,No,Yes,Yes
+DEMO00036,62,One year,DSL,69.22,4291.64,No,No,No
+DEMO00037,60,One year,Fiber optic,94.67,5680.2,No,No,No
+DEMO00038,20,One year,Fiber optic,68.72,1374.4,No,Yes,No
+DEMO00039,46,Two year,Fiber optic,69.26,3185.96,No,Yes,No
+DEMO00040,12,One year,DSL,55.98,671.76,No,Yes,No
+DEMO00041,55,Two year,Fiber optic,72.86,4007.3,No,Yes,No
+DEMO00042,51,Month-to-month,DSL,77.63,3959.13,No,Yes,No
+DEMO00043,25,Month-to-month,No,51.18,1279.5,No,No,No
+DEMO00044,4,One year,DSL,67.0,268.0,No,Yes,No
+DEMO00045,70,Two year,Fiber optic,55.36,3875.2,Yes,No,No
+DEMO00046,32,Month-to-month,DSL,125.0,4000.0,Yes,Yes,No
+DEMO00047,65,Month-to-month,Fiber optic,67.85,4410.25,Yes,Yes,No
+DEMO00048,49,One year,Fiber optic,107.09,5247.41,No,Yes,Yes
+DEMO00049,56,Month-to-month,Fiber optic,65.31,3657.36,Yes,Yes,No
+DEMO00050,55,Month-to-month,DSL,76.22,4192.1,No,No,No
+DEMO00051,14,Two year,No,38.29,536.06,Yes,Yes,No
+DEMO00052,26,One year,Fiber optic,59.27,1541.02,Yes,Yes,Yes
+DEMO00053,34,Month-to-month,Fiber optic,75.05,2551.7,No,Yes,Yes
+DEMO00054,36,Two year,No,108.06,3890.16,Yes,Yes,No
+DEMO00055,3,Month-to-month,No,75.33,225.99,No,No,No
+DEMO00056,39,Two year,DSL,103.21,4025.19,Yes,No,No
+DEMO00057,11,Month-to-month,DSL,85.38,939.18,No,No,Yes
+DEMO00058,54,One year,DSL,109.06,5889.24,Yes,Yes,No
+DEMO00059,49,Month-to-month,DSL,68.58,3360.42,No,Yes,No
+DEMO00060,67,Month-to-month,Fiber optic,125.0,8375.0,No,No,No
+DEMO00061,54,Two year,No,58.35,3150.9,Yes,Yes,No
+DEMO00062,26,Month-to-month,No,51.6,1341.6,Yes,No,No
+DEMO00063,70,Month-to-month,Fiber optic,40.96,2867.2,Yes,Yes,No
+DEMO00064,29,Month-to-month,Fiber optic,125.0,3625.0,No,Yes,No
+DEMO00065,23,One year,No,89.67,2062.41,No,No,No
+DEMO00066,66,Two year,No,61.98,4090.68,Yes,Yes,No
+DEMO00067,27,Two year,DSL,99.98,2699.46,No,No,No
+DEMO00068,5,Month-to-month,Fiber optic,86.5,432.5,No,Yes,Yes
+DEMO00069,34,Month-to-month,No,117.19,3984.46,No,Yes,Yes
+DEMO00070,58,Month-to-month,DSL,32.85,1905.3,No,Yes,No
+DEMO00071,13,One year,Fiber optic,63.63,827.19,No,Yes,No
+DEMO00072,33,Two year,No,58.9,1943.7,No,Yes,No
+DEMO00073,9,One year,No,22.63,203.67,No,Yes,Yes
+DEMO00074,50,One year,No,95.45,4772.5,Yes,Yes,No
+DEMO00075,34,Month-to-month,Fiber optic,63.51,2159.34,Yes,No,No
+DEMO00076,24,Two year,DSL,87.75,2106.0,Yes,Yes,No
+DEMO00077,16,Month-to-month,DSL,125.0,2000.0,No,Yes,Yes
+DEMO00078,41,Month-to-month,Fiber optic,61.52,2522.32,Yes,Yes,No
+DEMO00079,48,Month-to-month,Fiber optic,59.89,2874.72,No,No,No
+DEMO00080,68,Month-to-month,Fiber optic,72.85,4953.8,No,Yes,No
+DEMO00081,31,Month-to-month,Fiber optic,93.69,2904.39,No,Yes,No
+DEMO00082,11,Month-to-month,Fiber optic,56.4,620.4,No,Yes,No
+DEMO00083,60,Month-to-month,Fiber optic,54.86,3291.6,Yes,Yes,No
+DEMO00084,45,One year,DSL,95.37,4291.65,No,Yes,No
+DEMO00085,51,Month-to-month,DSL,79.09,4033.59,Yes,Yes,No
+DEMO00086,7,Month-to-month,DSL,20.93,146.51,No,No,Yes
+DEMO00087,22,Two year,DSL,40.59,892.98,No,Yes,No
+DEMO00088,56,One year,No,106.03,5937.68,No,Yes,No
+DEMO00089,60,Month-to-month,Fiber optic,79.65,4779.0,No,Yes,No
+DEMO00090,31,Month-to-month,DSL,51.71,1603.01,Yes,Yes,No
+DEMO00091,58,Two year,Fiber optic,65.91,3822.78,No,Yes,No
+DEMO00092,61,Month-to-month,Fiber optic,70.32,4289.52,No,Yes,No
+DEMO00093,28,Month-to-month,DSL,87.66,2454.48,No,Yes,No
+DEMO00094,65,Two year,DSL,37.4,2431.0,Yes,No,No
+DEMO00095,21,Month-to-month,DSL,49.82,1046.22,Yes,Yes,No
+DEMO00096,17,One year,Fiber optic,76.55,1301.35,No,No,No
+DEMO00097,49,One year,DSL,67.6,3312.4,Yes,Yes,No
+DEMO00098,46,One year,DSL,83.72,3851.12,No,Yes,No
+DEMO00099,10,Month-to-month,DSL,40.49,404.9,No,No,Yes
+DEMO00100,60,Month-to-month,Fiber optic,78.57,4714.2,No,No,No
+DEMO00101,14,Month-to-month,DSL,96.2,1346.8,Yes,Yes,Yes
+DEMO00102,58,Month-to-month,No,81.68,4737.44,No,No,No
+DEMO00103,0,Two year,DSL,73.34,0.0,Yes,Yes,Yes
+DEMO00104,58,Month-to-month,Fiber optic,67.7,3926.6,No,Yes,Yes
+DEMO00105,57,One year,Fiber optic,49.96,2847.72,No,No,No
+DEMO00106,56,One year,Fiber optic,68.27,3823.12,Yes,No,Yes
+DEMO00107,48,One year,DSL,100.23,4811.04,Yes,Yes,No
+DEMO00108,34,Month-to-month,Fiber optic,67.14,2282.76,Yes,Yes,No
+DEMO00109,51,Month-to-month,No,48.64,2480.64,No,Yes,No
+DEMO00110,20,Two year,DSL,58.19,1163.8,No,Yes,No
+DEMO00111,56,One year,DSL,74.82,4189.92,Yes,No,No
+DEMO00112,40,Two year,No,61.04,2441.6,Yes,Yes,No
+DEMO00113,33,Two year,Fiber optic,81.65,2694.45,No,Yes,No
+DEMO00114,36,One year,DSL,82.55,2971.8,Yes,Yes,No
+DEMO00115,41,Month-to-month,DSL,91.34,3744.94,No,Yes,No
+DEMO00116,2,One year,Fiber optic,104.17,208.34,No,Yes,No
+DEMO00117,10,Month-to-month,Fiber optic,93.9,939.0,No,No,Yes
+DEMO00118,17,One year,Fiber optic,47.58,808.86,No,Yes,No
+DEMO00119,8,Two year,No,48.32,386.56,No,No,No
+DEMO00120,32,Month-to-month,Fiber optic,68.18,2181.76,No,Yes,Yes
+DEMO00121,48,Month-to-month,DSL,59.17,2840.16,Yes,Yes,No
+DEMO00122,47,Month-to-month,Fiber optic,42.68,2005.96,Yes,Yes,No
+DEMO00123,34,Two year,DSL,59.4,2019.6,No,Yes,No
+DEMO00124,62,Month-to-month,DSL,58.61,3633.82,Yes,Yes,No
+DEMO00125,41,Month-to-month,DSL,53.88,2209.08,No,No,No
+DEMO00126,5,Month-to-month,DSL,62.42,312.1,No,No,No
+DEMO00127,55,Month-to-month,Fiber optic,98.28,5405.4,No,Yes,Yes
+DEMO00128,41,Month-to-month,DSL,74.78,3065.98,Yes,Yes,Yes
+DEMO00129,46,Month-to-month,Fiber optic,125.0,5750.0,No,No,No
+DEMO00130,41,Month-to-month,Fiber optic,74.09,3037.69,No,Yes,No
+DEMO00131,40,Month-to-month,Fiber optic,63.04,2521.6,Yes,No,No
+DEMO00132,6,Month-to-month,Fiber optic,70.1,420.6,No,Yes,Yes
+DEMO00133,40,Month-to-month,Fiber optic,76.16,3046.4,No,Yes,Yes
+DEMO00134,58,Month-to-month,Fiber optic,80.45,4666.1,No,Yes,No
+DEMO00135,22,One year,DSL,119.84,2636.48,No,No,No
+DEMO00136,44,Month-to-month,Fiber optic,49.71,2187.24,Yes,Yes,No
+DEMO00137,2,Month-to-month,Fiber optic,90.62,181.24,No,No,No
+DEMO00138,25,Month-to-month,DSL,74.99,1874.75,No,Yes,No
+DEMO00139,31,Month-to-month,DSL,32.29,1000.99,Yes,Yes,No
+DEMO00140,71,Month-to-month,DSL,88.5,6283.5,No,No,No
+DEMO00141,15,Month-to-month,Fiber optic,100.42,1506.3,Yes,Yes,Yes
+DEMO00142,20,Two year,Fiber optic,49.43,988.6,Yes,Yes,No
+DEMO00143,29,Month-to-month,DSL,69.79,2023.91,No,Yes,No
+DEMO00144,72,Month-to-month,Fiber optic,28.59,2058.48,Yes,No,Yes
+DEMO00145,62,Month-to-month,No,39.79,2466.98,No,Yes,No
+DEMO00146,2,Month-to-month,DSL,95.15,190.3,Yes,Yes,No
+DEMO00147,17,Month-to-month,No,58.81,999.77,No,No,No
+DEMO00148,59,One year,DSL,43.39,2560.01,Yes,No,No
+DEMO00149,4,Two year,No,75.51,302.04,No,No,No
+DEMO00150,62,Month-to-month,No,57.46,3562.52,Yes,No,No
+DEMO00151,20,Month-to-month,DSL,58.7,1174.0,No,No,No
+DEMO00152,66,Month-to-month,Fiber optic,87.74,5790.84,Yes,Yes,No
+DEMO00153,21,Month-to-month,No,42.12,884.52,Yes,Yes,No
+DEMO00154,31,One year,No,48.27,1496.37,No,No,No
+DEMO00155,48,Month-to-month,No,73.7,3537.6,No,No,No
+DEMO00156,9,Month-to-month,Fiber optic,93.27,839.43,No,No,Yes
+DEMO00157,40,Two year,DSL,99.72,3988.8,Yes,Yes,No
+DEMO00158,36,Month-to-month,No,54.04,1945.44,Yes,Yes,No
+DEMO00159,57,Month-to-month,Fiber optic,92.5,5272.5,No,Yes,Yes
+DEMO00160,72,One year,Fiber optic,51.18,3684.96,No,Yes,No
+DEMO00161,48,Month-to-month,Fiber optic,113.83,5463.84,Yes,Yes,No
+DEMO00162,29,Month-to-month,Fiber optic,42.79,1240.91,No,No,No
+DEMO00163,29,Month-to-month,DSL,101.88,2954.52,No,Yes,Yes
+DEMO00164,30,Two year,Fiber optic,54.24,1627.2,No,Yes,No
+DEMO00165,59,Month-to-month,DSL,118.32,6980.88,Yes,Yes,No
+DEMO00166,23,Month-to-month,Fiber optic,84.19,1936.37,No,Yes,No
+DEMO00167,12,Month-to-month,No,45.62,547.44,Yes,No,Yes
+DEMO00168,24,Month-to-month,Fiber optic,57.47,1379.28,No,Yes,No
+DEMO00169,1,One year,Fiber optic,88.75,88.75,Yes,Yes,No
+DEMO00170,7,Month-to-month,DSL,95.26,666.82,No,Yes,Yes
+DEMO00171,6,One year,No,68.3,409.8,No,Yes,No
+DEMO00172,56,One year,Fiber optic,71.07,3979.92,No,Yes,No
+DEMO00173,52,Two year,DSL,88.2,4586.4,Yes,No,No
+DEMO00174,50,Month-to-month,DSL,73.16,3658.0,Yes,No,No
+DEMO00175,33,Two year,DSL,38.96,1285.68,No,Yes,No
+DEMO00176,52,One year,Fiber optic,50.49,2625.48,No,Yes,No
+DEMO00177,11,Month-to-month,No,75.64,832.04,No,Yes,No
+DEMO00178,65,One year,Fiber optic,99.17,6446.05,Yes,Yes,Yes
+DEMO00179,36,Two year,DSL,108.78,3916.08,No,Yes,No
+DEMO00180,68,Month-to-month,No,88.71,6032.28,Yes,No,No
+DEMO00181,11,Two year,DSL,76.89,845.79,Yes,Yes,No
+DEMO00182,36,Month-to-month,No,87.97,3166.92,Yes,No,No
+DEMO00183,50,One year,DSL,54.0,2700.0,No,Yes,No
+DEMO00184,36,Two year,Fiber optic,66.32,2387.52,Yes,No,No
+DEMO00185,32,Month-to-month,No,50.22,1607.04,Yes,Yes,No
+DEMO00186,12,Two year,DSL,40.03,480.36,No,Yes,No
+DEMO00187,27,Month-to-month,Fiber optic,78.01,2106.27,No,Yes,Yes
+DEMO00188,17,One year,No,74.45,1265.65,Yes,No,No
+DEMO00189,22,One year,DSL,86.5,1903.0,Yes,Yes,No
+DEMO00190,49,Month-to-month,DSL,83.11,4072.39,No,Yes,Yes
+DEMO00191,46,Month-to-month,Fiber optic,75.82,3487.72,Yes,Yes,No
+DEMO00192,44,Month-to-month,DSL,83.36,3667.84,Yes,Yes,Yes
+DEMO00193,26,Month-to-month,DSL,68.98,1793.48,No,Yes,No
+DEMO00194,70,Month-to-month,Fiber optic,79.91,5593.7,Yes,Yes,No
+DEMO00195,6,Month-to-month,Fiber optic,52.57,315.42,No,Yes,No
+DEMO00196,25,Month-to-month,DSL,78.87,1971.75,Yes,Yes,No
+DEMO00197,8,Month-to-month,DSL,86.04,688.32,Yes,No,No
+DEMO00198,24,One year,No,53.93,1294.32,Yes,No,No
+DEMO00199,70,One year,Fiber optic,71.24,4986.8,Yes,Yes,No
+DEMO00200,26,One year,No,55.03,1430.78,Yes,Yes,No
+DEMO00201,66,Month-to-month,Fiber optic,57.36,3785.76,Yes,Yes,No
+DEMO00202,36,Two year,No,43.0,1548.0,No,Yes,No
+DEMO00203,51,One year,Fiber optic,100.38,5119.38,No,Yes,No
+DEMO00204,33,Month-to-month,DSL,95.58,3154.14,Yes,Yes,Yes
+DEMO00205,19,Month-to-month,No,82.9,1575.1,No,Yes,No
+DEMO00206,55,One year,Fiber optic,117.33,6453.15,No,No,No
+DEMO00207,70,Month-to-month,DSL,65.46,4582.2,No,Yes,No
+DEMO00208,19,Month-to-month,DSL,125.0,2375.0,Yes,No,Yes
+DEMO00209,56,Two year,Fiber optic,64.54,3614.24,Yes,Yes,Yes
+DEMO00210,19,Month-to-month,DSL,76.12,1446.28,Yes,Yes,Yes
+DEMO00211,52,Month-to-month,DSL,60.45,3143.4,Yes,Yes,No
+DEMO00212,57,Two year,DSL,78.94,4499.58,Yes,No,Yes
+DEMO00213,32,One year,Fiber optic,90.05,2881.6,No,No,No
+DEMO00214,53,Month-to-month,Fiber optic,67.27,3565.31,No,Yes,No
+DEMO00215,19,Two year,Fiber optic,112.64,2140.16,Yes,Yes,No
+DEMO00216,5,Two year,DSL,75.74,378.7,No,Yes,No
+DEMO00217,7,Month-to-month,DSL,76.49,535.43,Yes,Yes,No
+DEMO00218,32,One year,Fiber optic,48.18,1541.76,No,Yes,No
+DEMO00219,65,Month-to-month,DSL,80.04,5202.6,No,Yes,No
+DEMO00220,9,Month-to-month,Fiber optic,66.78,601.02,Yes,Yes,Yes
+DEMO00221,33,One year,DSL,55.4,1828.2,No,No,Yes
+DEMO00222,51,Month-to-month,DSL,51.36,2619.36,No,Yes,No
+DEMO00223,14,One year,DSL,125.0,1750.0,No,Yes,No
+DEMO00224,52,Two year,Fiber optic,63.68,3311.36,No,Yes,No
+DEMO00225,22,Month-to-month,Fiber optic,35.03,770.66,No,Yes,No
+DEMO00226,59,One year,Fiber optic,53.24,3141.16,Yes,Yes,No
+DEMO00227,42,Month-to-month,DSL,68.76,2887.92,Yes,No,No
+DEMO00228,39,Two year,Fiber optic,83.12,3241.68,No,No,No
+DEMO00229,12,Month-to-month,Fiber optic,83.32,999.84,Yes,Yes,No
+DEMO00230,33,One year,DSL,86.24,2845.92,No,No,No
+DEMO00231,62,One year,Fiber optic,54.52,3380.24,No,Yes,No
+DEMO00232,1,Month-to-month,DSL,78.17,78.17,Yes,Yes,Yes
+DEMO00233,55,One year,Fiber optic,48.97,2693.35,Yes,Yes,No
+DEMO00234,35,One year,DSL,55.13,1929.55,No,Yes,No
+DEMO00235,52,One year,Fiber optic,47.97,2494.44,Yes,Yes,No
+DEMO00236,48,One year,No,41.48,1991.04,Yes,No,No
+DEMO00237,31,Two year,DSL,95.54,2961.74,Yes,Yes,No
+DEMO00238,22,Month-to-month,Fiber optic,86.53,1903.66,No,No,Yes
+DEMO00239,45,Month-to-month,Fiber optic,93.44,4204.8,No,No,Yes
+DEMO00240,10,Month-to-month,DSL,70.94,709.4,Yes,No,No
+DEMO00241,42,One year,Fiber optic,88.64,3722.88,No,Yes,No
+DEMO00242,6,Month-to-month,Fiber optic,27.73,166.38,Yes,No,No
+DEMO00243,47,Month-to-month,No,90.71,4263.37,No,Yes,No
+DEMO00244,45,Month-to-month,No,74.25,3341.25,Yes,Yes,No
+DEMO00245,6,Two year,DSL,85.05,510.3,No,Yes,No
+DEMO00246,55,Month-to-month,Fiber optic,79.12,4351.6,No,No,No
+DEMO00247,30,One year,Fiber optic,46.31,1389.3,No,Yes,No
+DEMO00248,57,Month-to-month,DSL,34.05,1940.85,Yes,Yes,No
+DEMO00249,3,Two year,DSL,52.91,158.73,No,No,No
+DEMO00250,13,Month-to-month,No,83.56,1086.28,No,Yes,No
+DEMO00251,36,Month-to-month,DSL,86.56,3116.16,No,No,No
+DEMO00252,13,Two year,Fiber optic,37.17,483.21,No,Yes,No
+DEMO00253,24,Two year,No,46.45,1114.8,No,Yes,No
+DEMO00254,48,Month-to-month,DSL,52.64,2526.72,Yes,Yes,No
+DEMO00255,10,Month-to-month,Fiber optic,61.42,614.2,No,Yes,No
+DEMO00256,49,One year,No,37.31,1828.19,Yes,Yes,No
+DEMO00257,7,Two year,Fiber optic,35.87,251.09,No,Yes,No
+DEMO00258,12,Month-to-month,DSL,50.28,603.36,Yes,Yes,No
+DEMO00259,42,Month-to-month,DSL,72.07,3026.94,Yes,No,No
+DEMO00260,57,One year,No,41.67,2375.19,No,No,No
+DEMO00261,12,One year,DSL,67.22,806.64,No,Yes,No
+DEMO00262,21,One year,Fiber optic,95.41,2003.61,No,Yes,No
+DEMO00263,67,One year,DSL,38.76,2596.92,No,Yes,No
+DEMO00264,72,Month-to-month,Fiber optic,65.05,4683.6,Yes,No,No
+DEMO00265,42,Two year,No,94.59,3972.78,Yes,No,No
+DEMO00266,32,Two year,Fiber optic,59.96,1918.72,Yes,Yes,No
+DEMO00267,25,One year,No,56.23,1405.75,No,Yes,Yes
+DEMO00268,44,Month-to-month,DSL,97.92,4308.48,No,No,No
+DEMO00269,43,Month-to-month,Fiber optic,62.65,2693.95,No,No,No
+DEMO00270,21,One year,No,96.51,2026.71,No,Yes,Yes
+DEMO00271,1,Month-to-month,Fiber optic,80.3,80.3,Yes,No,Yes
+DEMO00272,11,Two year,DSL,61.77,679.47,No,Yes,No
+DEMO00273,69,Month-to-month,No,81.51,5624.19,No,Yes,No
+DEMO00274,30,One year,Fiber optic,77.69,2330.7,No,No,No
+DEMO00275,35,Two year,Fiber optic,94.5,3307.5,Yes,Yes,No
+DEMO00276,34,Month-to-month,No,56.84,1932.56,Yes,Yes,No
+DEMO00277,57,Month-to-month,DSL,70.99,4046.43,Yes,No,No
+DEMO00278,4,One year,DSL,68.52,274.08,Yes,No,No
+DEMO00279,6,One year,DSL,86.9,521.4,No,Yes,Yes
+DEMO00280,20,Month-to-month,Fiber optic,45.4,908.0,Yes,Yes,No
+DEMO00281,35,One year,DSL,94.41,3304.35,No,No,No
+DEMO00282,48,Two year,Fiber optic,81.19,3897.12,No,Yes,No
+DEMO00283,35,Month-to-month,DSL,38.39,1343.65,No,No,No
+DEMO00284,32,Month-to-month,Fiber optic,99.0,3168.0,Yes,No,Yes
+DEMO00285,68,Month-to-month,DSL,123.62,8406.16,Yes,Yes,No
+DEMO00286,11,Month-to-month,DSL,94.04,1034.44,Yes,Yes,Yes
+DEMO00287,41,Month-to-month,DSL,104.25,4274.25,No,No,No
+DEMO00288,39,Month-to-month,Fiber optic,72.05,2809.95,Yes,No,No
+DEMO00289,34,One year,Fiber optic,30.12,1024.08,No,Yes,No
+DEMO00290,58,Month-to-month,DSL,25.74,1492.92,Yes,Yes,No
+DEMO00291,19,Two year,No,76.12,1446.28,Yes,No,No
+DEMO00292,69,Month-to-month,Fiber optic,55.79,3849.51,Yes,Yes,No
+DEMO00293,24,Month-to-month,DSL,48.05,1153.2,No,Yes,No
+DEMO00294,39,One year,No,68.49,2671.11,No,No,No
+DEMO00295,38,Two year,DSL,84.77,3221.26,No,No,No
+DEMO00296,62,Month-to-month,DSL,35.13,2178.06,No,No,No
+DEMO00297,32,Month-to-month,Fiber optic,59.23,1895.36,No,No,No
+DEMO00298,20,Month-to-month,DSL,106.24,2124.8,No,Yes,Yes
+DEMO00299,1,Month-to-month,DSL,44.19,44.19,Yes,No,No
+DEMO00300,26,Month-to-month,Fiber optic,90.87,2362.62,No,Yes,No
+DEMO00301,60,Month-to-month,DSL,58.37,3502.2,No,Yes,No
+DEMO00302,0,Month-to-month,Fiber optic,83.1,0.0,Yes,No,No
+DEMO00303,65,Month-to-month,No,96.34,6262.1,No,No,No
+DEMO00304,39,Two year,Fiber optic,87.79,3423.81,No,No,No
+DEMO00305,10,One year,Fiber optic,91.82,918.2,No,Yes,No
+DEMO00306,22,Month-to-month,Fiber optic,42.36,931.92,Yes,No,Yes
+DEMO00307,40,Month-to-month,No,96.73,3869.2,No,Yes,Yes
+DEMO00308,23,Month-to-month,DSL,49.54,1139.42,No,No,No
+DEMO00309,7,Month-to-month,DSL,76.23,533.61,Yes,No,No
+DEMO00310,48,One year,Fiber optic,76.2,3657.6,Yes,Yes,No
+DEMO00311,49,Two year,Fiber optic,81.64,4000.36,Yes,No,No
+DEMO00312,8,Two year,DSL,78.09,624.72,Yes,Yes,No
+DEMO00313,20,Two year,Fiber optic,49.75,995.0,No,No,No
+DEMO00314,17,Two year,DSL,37.6,639.2,No,No,No
+DEMO00315,48,Two year,No,90.94,4365.12,Yes,No,No
+DEMO00316,53,Month-to-month,DSL,74.46,3946.38,Yes,Yes,No
+DEMO00317,53,Month-to-month,DSL,97.59,5172.27,No,Yes,No
+DEMO00318,68,Month-to-month,DSL,68.93,4687.24,Yes,No,No
+DEMO00319,56,One year,DSL,36.28,2031.68,No,No,No
+DEMO00320,23,Month-to-month,DSL,93.19,2143.37,Yes,No,Yes
+DEMO00321,7,Two year,DSL,61.11,427.77,Yes,Yes,No
+DEMO00322,44,One year,DSL,78.21,3441.24,No,Yes,Yes
+DEMO00323,66,Month-to-month,DSL,54.46,3594.36,Yes,No,No
+DEMO00324,71,Month-to-month,DSL,109.46,7771.66,No,No,No
+DEMO00325,16,Month-to-month,Fiber optic,48.96,783.36,Yes,Yes,Yes
+DEMO00326,17,Month-to-month,DSL,61.9,1052.3,No,Yes,No
+DEMO00327,2,Two year,DSL,72.58,145.16,No,Yes,No
+DEMO00328,10,One year,DSL,43.79,437.9,No,Yes,No
+DEMO00329,40,One year,DSL,77.93,3117.2,Yes,Yes,No
+DEMO00330,39,Month-to-month,DSL,108.69,4238.91,No,Yes,Yes
+DEMO00331,27,Month-to-month,Fiber optic,58.23,1572.21,No,Yes,No
+DEMO00332,22,Month-to-month,No,79.48,1748.56,Yes,No,No
+DEMO00333,60,One year,No,18.0,1080.0,Yes,No,No
+DEMO00334,33,One year,Fiber optic,69.07,2279.31,No,No,No
+DEMO00335,59,Month-to-month,Fiber optic,62.49,3686.91,Yes,Yes,No
+DEMO00336,70,Two year,DSL,50.36,3525.2,No,Yes,No
+DEMO00337,23,Month-to-month,Fiber optic,95.95,2206.85,No,Yes,Yes
+DEMO00338,14,Two year,Fiber optic,62.17,870.38,Yes,Yes,No
+DEMO00339,69,Month-to-month,No,65.74,4536.06,No,Yes,No
+DEMO00340,46,Month-to-month,No,60.95,2803.7,No,No,No
+DEMO00341,21,Two year,Fiber optic,24.0,504.0,Yes,No,No
+DEMO00342,45,Month-to-month,Fiber optic,42.83,1927.35,No,No,No
+DEMO00343,37,Month-to-month,Fiber optic,93.07,3443.59,Yes,Yes,No
+DEMO00344,66,Month-to-month,DSL,19.36,1277.76,Yes,Yes,Yes
+DEMO00345,18,Month-to-month,No,51.61,928.98,No,Yes,No
+DEMO00346,72,One year,DSL,60.41,4349.52,Yes,Yes,No
+DEMO00347,68,Two year,No,111.85,7605.8,No,No,No
+DEMO00348,13,Two year,Fiber optic,88.45,1149.85,Yes,Yes,No
+DEMO00349,12,Month-to-month,DSL,56.63,679.56,No,No,Yes
+DEMO00350,38,Month-to-month,Fiber optic,101.31,3849.78,Yes,Yes,Yes
+DEMO00351,3,Month-to-month,DSL,52.23,156.69,No,No,Yes
+DEMO00352,21,Month-to-month,Fiber optic,94.22,1978.62,No,No,No
+DEMO00353,31,Month-to-month,Fiber optic,37.39,1159.09,No,Yes,No
+DEMO00354,70,Two year,Fiber optic,95.76,6703.2,No,No,No
+DEMO00355,72,Two year,No,60.25,4338.0,No,Yes,No
+DEMO00356,11,One year,DSL,45.32,498.52,No,No,No
+DEMO00357,65,Month-to-month,DSL,64.79,4211.35,No,No,No
+DEMO00358,6,Month-to-month,Fiber optic,76.66,459.96,No,No,Yes
+DEMO00359,54,Month-to-month,DSL,58.13,3139.02,No,No,No
+DEMO00360,61,Month-to-month,Fiber optic,83.29,5080.69,No,Yes,No
+DEMO00361,65,Month-to-month,DSL,56.01,3640.65,Yes,No,No
+DEMO00362,16,Month-to-month,Fiber optic,84.89,1358.24,No,No,Yes
+DEMO00363,65,Month-to-month,Fiber optic,80.61,5239.65,No,Yes,Yes
+DEMO00364,8,Two year,No,68.54,548.32,Yes,Yes,No
+DEMO00365,37,Month-to-month,DSL,59.41,2198.17,Yes,No,No
+DEMO00366,34,Two year,No,73.64,2503.76,No,Yes,No
+DEMO00367,23,Month-to-month,Fiber optic,83.21,1913.83,No,Yes,No
+DEMO00368,1,One year,DSL,119.48,119.48,Yes,No,No
+DEMO00369,56,Month-to-month,Fiber optic,92.55,5182.8,Yes,No,Yes
+DEMO00370,24,Month-to-month,Fiber optic,93.42,2242.08,Yes,Yes,Yes
+DEMO00371,48,Month-to-month,DSL,125.0,6000.0,No,Yes,Yes
+DEMO00372,29,Month-to-month,Fiber optic,82.38,2389.02,No,Yes,Yes
+DEMO00373,27,Two year,DSL,81.63,2204.01,No,No,No
+DEMO00374,64,Month-to-month,DSL,86.9,5561.6,No,Yes,No
+DEMO00375,6,One year,Fiber optic,45.78,274.68,No,Yes,Yes
+DEMO00376,53,Month-to-month,Fiber optic,59.35,3145.55,Yes,No,No
+DEMO00377,54,Month-to-month,Fiber optic,57.85,3123.9,No,No,Yes
+DEMO00378,27,Month-to-month,DSL,85.54,2309.58,Yes,No,No
+DEMO00379,19,Month-to-month,No,65.82,1250.58,Yes,Yes,No
+DEMO00380,0,Two year,Fiber optic,73.32,0.0,No,No,No
+DEMO00381,68,Two year,No,96.1,6534.8,No,Yes,No
+DEMO00382,69,One year,No,90.72,6259.68,Yes,Yes,Yes
+DEMO00383,17,Month-to-month,DSL,66.12,1124.04,No,No,No
+DEMO00384,2,Month-to-month,Fiber optic,53.92,107.84,No,No,No
+DEMO00385,8,Two year,DSL,97.25,778.0,Yes,Yes,No
+DEMO00386,4,Month-to-month,Fiber optic,88.57,354.28,Yes,No,No
+DEMO00387,60,Month-to-month,Fiber optic,31.45,1887.0,Yes,Yes,No
+DEMO00388,65,Month-to-month,DSL,62.48,4061.2,No,Yes,No
+DEMO00389,11,One year,No,73.97,813.67,No,Yes,No
+DEMO00390,54,One year,DSL,88.69,4789.26,No,Yes,No
+DEMO00391,13,One year,Fiber optic,91.84,1193.92,Yes,No,Yes
+DEMO00392,26,One year,Fiber optic,76.81,1997.06,No,No,Yes
+DEMO00393,43,Month-to-month,DSL,84.05,3614.15,No,No,No
+DEMO00394,52,Two year,Fiber optic,71.54,3720.08,No,Yes,No
+DEMO00395,63,Month-to-month,Fiber optic,53.83,3391.29,Yes,Yes,No
+DEMO00396,3,One year,DSL,63.73,191.19,No,Yes,No
+DEMO00397,14,Month-to-month,Fiber optic,70.46,986.44,No,No,No
+DEMO00398,20,Two year,DSL,69.17,1383.4,Yes,Yes,No
+DEMO00399,22,Month-to-month,Fiber optic,24.75,544.5,Yes,Yes,No
+DEMO00400,72,Month-to-month,DSL,60.46,4353.12,Yes,No,No
+DEMO00401,56,Month-to-month,No,71.35,3995.6,Yes,No,No
+DEMO00402,23,Month-to-month,No,63.25,1454.75,No,Yes,No
+DEMO00403,70,Month-to-month,DSL,64.08,4485.6,Yes,Yes,No
+DEMO00404,36,One year,DSL,81.71,2941.56,Yes,No,No
+DEMO00405,36,Month-to-month,Fiber optic,44.11,1587.96,No,Yes,No
+DEMO00406,31,Two year,Fiber optic,30.93,958.83,Yes,Yes,No
+DEMO00407,10,Month-to-month,Fiber optic,61.64,616.4,Yes,No,No
+DEMO00408,68,One year,DSL,88.34,6007.12,No,Yes,No
+DEMO00409,1,Month-to-month,DSL,110.5,110.5,Yes,Yes,No
+DEMO00410,12,One year,No,88.77,1065.24,Yes,Yes,Yes
+DEMO00411,16,One year,Fiber optic,34.76,556.16,Yes,Yes,No
+DEMO00412,20,Month-to-month,No,64.42,1288.4,Yes,Yes,No
+DEMO00413,9,Two year,Fiber optic,76.16,685.44,No,Yes,No
+DEMO00414,1,Month-to-month,No,74.26,74.26,Yes,Yes,No
+DEMO00415,49,Month-to-month,DSL,82.94,4064.06,Yes,Yes,Yes
+DEMO00416,70,One year,DSL,47.99,3359.3,No,No,No
+DEMO00417,8,Two year,No,71.56,572.48,No,No,No
+DEMO00418,21,Month-to-month,No,80.09,1681.89,Yes,Yes,No
+DEMO00419,36,Month-to-month,DSL,89.82,3233.52,Yes,Yes,No
+DEMO00420,67,Two year,DSL,50.66,3394.22,No,No,No
+DEMO00421,50,One year,Fiber optic,61.72,3086.0,No,No,Yes
+DEMO00422,55,Two year,Fiber optic,18.0,990.0,No,No,No
+DEMO00423,42,Month-to-month,DSL,55.08,2313.36,Yes,Yes,No
+DEMO00424,30,One year,No,57.41,1722.3,Yes,Yes,No
+DEMO00425,14,Month-to-month,DSL,45.53,637.42,Yes,Yes,No
+DEMO00426,63,Two year,Fiber optic,73.97,4660.11,No,No,No
+DEMO00427,58,Month-to-month,DSL,68.66,3982.28,No,Yes,Yes
+DEMO00428,1,One year,DSL,18.0,18.0,Yes,Yes,No
+DEMO00429,52,Month-to-month,Fiber optic,75.17,3908.84,No,Yes,No
+DEMO00430,6,One year,DSL,47.72,286.32,Yes,Yes,No
+DEMO00431,53,One year,Fiber optic,81.66,4327.98,No,Yes,No
+DEMO00432,60,Month-to-month,DSL,39.24,2354.4,No,Yes,No
+DEMO00433,9,Two year,No,70.72,636.48,No,Yes,No
+DEMO00434,31,Month-to-month,Fiber optic,63.2,1959.2,Yes,No,No
+DEMO00435,9,One year,No,77.27,695.43,No,No,No
+DEMO00436,41,Month-to-month,DSL,72.99,2992.59,Yes,Yes,No
+DEMO00437,67,Month-to-month,DSL,63.88,4279.96,No,No,No
+DEMO00438,5,Month-to-month,DSL,33.13,165.65,Yes,No,Yes
+DEMO00439,29,Month-to-month,Fiber optic,34.55,1001.95,No,Yes,No
+DEMO00440,71,Month-to-month,DSL,55.99,3975.29,Yes,Yes,No
+DEMO00441,21,One year,DSL,69.8,1465.8,Yes,Yes,No
+DEMO00442,9,One year,DSL,55.4,498.6,Yes,Yes,No
+DEMO00443,35,One year,DSL,85.01,2975.35,Yes,Yes,No
+DEMO00444,37,Month-to-month,Fiber optic,63.3,2342.1,Yes,Yes,No
+DEMO00445,48,Month-to-month,DSL,46.84,2248.32,No,Yes,No
+DEMO00446,22,Month-to-month,DSL,63.33,1393.26,Yes,Yes,No
+DEMO00447,69,One year,Fiber optic,75.42,5203.98,Yes,Yes,No
+DEMO00448,38,Two year,Fiber optic,77.8,2956.4,Yes,Yes,Yes
+DEMO00449,20,Month-to-month,DSL,115.08,2301.6,Yes,No,No
+DEMO00450,70,One year,Fiber optic,53.95,3776.5,No,Yes,Yes
+DEMO00451,67,Month-to-month,Fiber optic,68.24,4572.08,No,Yes,Yes
+DEMO00452,36,Month-to-month,DSL,80.23,2888.28,Yes,Yes,Yes
+DEMO00453,1,Month-to-month,Fiber optic,69.44,69.44,No,No,No
+DEMO00454,43,Month-to-month,No,57.99,2493.57,No,No,No
+DEMO00455,40,One year,Fiber optic,32.82,1312.8,No,Yes,No
+DEMO00456,10,Two year,No,57.74,577.4,Yes,Yes,No
+DEMO00457,46,Month-to-month,Fiber optic,44.23,2034.58,Yes,Yes,No
+DEMO00458,61,Month-to-month,DSL,28.56,1742.16,No,Yes,No
+DEMO00459,7,One year,Fiber optic,50.9,356.3,No,No,No
+DEMO00460,52,Two year,Fiber optic,44.87,2333.24,No,Yes,No
+DEMO00461,10,One year,No,84.01,840.1,No,No,No
+DEMO00462,54,Month-to-month,Fiber optic,84.43,4559.22,Yes,Yes,No
+DEMO00463,30,One year,DSL,48.31,1449.3,No,Yes,No
+DEMO00464,0,Month-to-month,Fiber optic,63.75,0.0,No,No,No
+DEMO00465,70,Two year,DSL,25.4,1778.0,Yes,Yes,No
+DEMO00466,12,Month-to-month,Fiber optic,58.14,697.68,No,No,Yes
+DEMO00467,43,One year,Fiber optic,79.58,3421.94,Yes,Yes,No
+DEMO00468,13,Month-to-month,Fiber optic,89.8,1167.4,No,No,Yes
+DEMO00469,68,Month-to-month,No,52.89,3596.52,No,Yes,No
+DEMO00470,53,Two year,Fiber optic,95.24,5047.72,No,Yes,No
+DEMO00471,58,One year,Fiber optic,33.62,1949.96,No,No,No
+DEMO00472,31,Month-to-month,Fiber optic,40.06,1241.86,No,Yes,No
+DEMO00473,34,Two year,No,87.03,2959.02,Yes,Yes,No
+DEMO00474,46,Two year,No,110.11,5065.06,Yes,No,No
+DEMO00475,57,Month-to-month,DSL,81.84,4664.88,Yes,Yes,No
+DEMO00476,61,Month-to-month,Fiber optic,69.03,4210.83,Yes,No,No
+DEMO00477,1,Month-to-month,DSL,18.0,18.0,Yes,Yes,No
+DEMO00478,48,One year,No,21.46,1030.08,No,Yes,No
+DEMO00479,7,Month-to-month,Fiber optic,73.11,511.77,Yes,Yes,No
+DEMO00480,21,Month-to-month,Fiber optic,61.41,1289.61,Yes,Yes,No
+DEMO00481,60,Two year,DSL,43.46,2607.6,No,No,No
+DEMO00482,18,Two year,DSL,71.57,1288.26,Yes,Yes,No
+DEMO00483,58,Two year,Fiber optic,72.76,4220.08,No,Yes,No
+DEMO00484,33,Two year,DSL,92.67,3058.11,No,Yes,No
+DEMO00485,16,One year,DSL,73.28,1172.48,No,Yes,No
+DEMO00486,24,One year,No,99.48,2387.52,Yes,Yes,Yes
+DEMO00487,38,One year,Fiber optic,70.19,2667.22,Yes,No,No
+DEMO00488,55,Month-to-month,DSL,67.23,3697.65,No,No,No
+DEMO00489,44,Month-to-month,DSL,95.54,4203.76,No,No,No
+DEMO00490,68,Month-to-month,No,46.52,3163.36,Yes,Yes,No
+DEMO00491,63,One year,Fiber optic,125.0,7875.0,No,Yes,No
+DEMO00492,54,Month-to-month,Fiber optic,79.01,4266.54,No,Yes,No
+DEMO00493,44,Month-to-month,DSL,79.14,3482.16,Yes,No,Yes
+DEMO00494,21,One year,DSL,82.6,1734.6,No,Yes,Yes
+DEMO00495,30,Month-to-month,DSL,115.05,3451.5,Yes,Yes,No
+DEMO00496,8,Month-to-month,Fiber optic,89.02,712.16,Yes,Yes,No
+DEMO00497,27,Two year,DSL,31.48,849.96,No,No,No
+DEMO00498,67,Two year,DSL,103.68,6946.56,Yes,No,No
+DEMO00499,31,Month-to-month,Fiber optic,61.82,1916.42,No,No,Yes
+DEMO00500,8,Month-to-month,No,72.57,580.56,Yes,Yes,No
+DEMO00501,47,Month-to-month,Fiber optic,39.3,1847.1,Yes,No,No
+DEMO00502,70,One year,Fiber optic,82.63,5784.1,No,Yes,No
+DEMO00503,63,Two year,Fiber optic,54.37,3425.31,Yes,Yes,No
+DEMO00504,20,Month-to-month,Fiber optic,72.4,1448.0,Yes,Yes,No
+DEMO00505,33,One year,DSL,63.18,2084.94,No,Yes,No
+DEMO00506,38,Month-to-month,Fiber optic,116.2,4415.6,No,Yes,No
+DEMO00507,18,Month-to-month,Fiber optic,117.57,2116.26,No,Yes,Yes
+DEMO00508,19,Two year,Fiber optic,71.12,1351.28,Yes,Yes,No
+DEMO00509,17,Month-to-month,No,71.54,1216.18,Yes,No,No
+DEMO00510,72,Month-to-month,No,61.04,4394.88,No,No,No
+DEMO00511,54,Month-to-month,DSL,96.54,5213.16,Yes,No,No
+DEMO00512,61,One year,Fiber optic,62.11,3788.71,Yes,Yes,No
+DEMO00513,59,Two year,DSL,59.89,3533.51,No,Yes,No
+DEMO00514,70,Two year,DSL,93.49,6544.3,Yes,No,No
+DEMO00515,7,Month-to-month,DSL,57.08,399.56,Yes,Yes,Yes
+DEMO00516,64,Month-to-month,DSL,69.09,4421.76,Yes,Yes,No
+DEMO00517,4,One year,Fiber optic,32.05,128.2,No,Yes,No
+DEMO00518,34,Month-to-month,Fiber optic,86.9,2954.6,No,No,Yes
+DEMO00519,43,Two year,No,116.58,5012.94,No,Yes,No
+DEMO00520,26,One year,DSL,87.31,2270.06,Yes,No,No
+DEMO00521,10,Month-to-month,DSL,105.08,1050.8,Yes,Yes,No
+DEMO00522,14,Two year,Fiber optic,49.69,695.66,No,Yes,No
+DEMO00523,60,Month-to-month,DSL,75.67,4540.2,Yes,Yes,Yes
+DEMO00524,23,Month-to-month,DSL,47.36,1089.28,No,Yes,No
+DEMO00525,22,One year,No,64.53,1419.66,No,Yes,No
+DEMO00526,67,Month-to-month,DSL,88.53,5931.51,No,Yes,No
+DEMO00527,10,One year,DSL,72.44,724.4,Yes,Yes,No
+DEMO00528,66,One year,Fiber optic,36.1,2382.6,No,Yes,Yes
+DEMO00529,67,Two year,Fiber optic,38.44,2575.48,Yes,No,No
+DEMO00530,43,Two year,Fiber optic,36.85,1584.55,No,Yes,No
+DEMO00531,12,Month-to-month,DSL,81.79,981.48,No,Yes,Yes
+DEMO00532,11,Month-to-month,Fiber optic,119.53,1314.83,No,Yes,Yes
+DEMO00533,20,One year,DSL,102.7,2054.0,No,Yes,No
+DEMO00534,42,Two year,Fiber optic,24.5,1029.0,No,Yes,No
+DEMO00535,11,Month-to-month,Fiber optic,104.11,1145.21,No,No,No
+DEMO00536,33,Month-to-month,No,92.47,3051.51,Yes,Yes,No
+DEMO00537,8,Month-to-month,DSL,32.91,263.28,No,No,Yes
+DEMO00538,39,Month-to-month,Fiber optic,62.72,2446.08,No,Yes,No
+DEMO00539,1,One year,DSL,96.29,96.29,Yes,Yes,No
+DEMO00540,51,Month-to-month,DSL,83.21,4243.71,No,No,No
+DEMO00541,4,One year,DSL,38.58,154.32,No,Yes,No
+DEMO00542,14,Two year,Fiber optic,84.66,1185.24,Yes,Yes,No
+DEMO00543,12,Two year,DSL,18.7,224.4,Yes,Yes,No
+DEMO00544,60,Month-to-month,Fiber optic,64.65,3879.0,No,No,No
+DEMO00545,3,Month-to-month,DSL,97.31,291.93,Yes,No,No
+DEMO00546,31,One year,No,70.44,2183.64,Yes,Yes,No
+DEMO00547,43,Two year,No,58.03,2495.29,No,No,No
+DEMO00548,37,Month-to-month,DSL,91.34,3379.58,Yes,Yes,Yes
+DEMO00549,49,Two year,DSL,93.39,4576.11,Yes,Yes,No
+DEMO00550,58,Month-to-month,DSL,101.44,5883.52,No,No,No
+DEMO00551,28,Two year,No,90.98,2547.44,Yes,Yes,No
+DEMO00552,60,Month-to-month,DSL,95.95,5757.0,No,Yes,No
+DEMO00553,23,Month-to-month,Fiber optic,87.59,2014.57,No,No,No
+DEMO00554,71,Month-to-month,Fiber optic,76.37,5422.27,No,Yes,No
+DEMO00555,36,Month-to-month,Fiber optic,72.15,2597.4,No,No,No
+DEMO00556,53,Month-to-month,Fiber optic,64.31,3408.43,No,Yes,No
+DEMO00557,63,Month-to-month,Fiber optic,40.9,2576.7,Yes,Yes,No
+DEMO00558,57,Month-to-month,No,47.07,2682.99,No,Yes,No
+DEMO00559,62,One year,DSL,63.23,3920.26,Yes,No,No
+DEMO00560,39,Month-to-month,No,75.79,2955.81,No,Yes,No
+DEMO00561,3,One year,DSL,104.58,313.74,No,Yes,No
+DEMO00562,35,Two year,Fiber optic,69.0,2415.0,Yes,No,No
+DEMO00563,13,Month-to-month,No,94.08,1223.04,Yes,No,No
+DEMO00564,64,Month-to-month,Fiber optic,95.9,6137.6,No,No,No
+DEMO00565,17,Two year,Fiber optic,64.45,1095.65,Yes,Yes,No
+DEMO00566,16,Two year,DSL,84.27,1348.32,Yes,Yes,Yes
+DEMO00567,18,Month-to-month,Fiber optic,64.16,1154.88,Yes,Yes,No
+DEMO00568,46,Two year,DSL,101.73,4679.58,No,No,No
+DEMO00569,41,Month-to-month,Fiber optic,85.26,3495.66,No,No,Yes
+DEMO00570,69,Month-to-month,Fiber optic,41.43,2858.67,No,No,No
+DEMO00571,30,One year,DSL,73.88,2216.4,No,Yes,No
+DEMO00572,20,Month-to-month,DSL,109.55,2191.0,Yes,Yes,No
+DEMO00573,3,One year,DSL,65.65,196.95,Yes,Yes,No
+DEMO00574,0,Month-to-month,DSL,80.75,0.0,No,Yes,No
+DEMO00575,27,One year,DSL,83.1,2243.7,No,Yes,No
+DEMO00576,67,Month-to-month,No,45.12,3023.04,No,Yes,No
+DEMO00577,38,Month-to-month,Fiber optic,82.26,3125.88,Yes,No,No
+DEMO00578,65,Month-to-month,DSL,36.55,2375.75,No,No,No
+DEMO00579,7,Month-to-month,Fiber optic,54.99,384.93,No,No,Yes
+DEMO00580,6,One year,No,95.82,574.92,No,No,No
+DEMO00581,60,Month-to-month,DSL,78.56,4713.6,No,No,No
+DEMO00582,7,Month-to-month,DSL,62.69,438.83,No,No,Yes
+DEMO00583,3,Month-to-month,DSL,80.72,242.16,No,Yes,Yes
+DEMO00584,29,Month-to-month,DSL,68.56,1988.24,No,Yes,No
+DEMO00585,67,Two year,Fiber optic,70.3,4710.1,No,Yes,No
+DEMO00586,50,Month-to-month,No,85.76,4288.0,Yes,Yes,No
+DEMO00587,7,Two year,DSL,52.54,367.78,Yes,Yes,No
+DEMO00588,61,Month-to-month,Fiber optic,70.97,4329.17,No,No,No
+DEMO00589,61,One year,DSL,62.51,3813.11,No,No,No
+DEMO00590,58,Month-to-month,Fiber optic,31.95,1853.1,No,No,No
+DEMO00591,65,Month-to-month,Fiber optic,47.91,3114.15,No,No,No
+DEMO00592,17,Two year,DSL,107.64,1829.88,Yes,No,No
+DEMO00593,71,Two year,DSL,79.23,5625.33,No,Yes,No
+DEMO00594,23,Two year,Fiber optic,38.23,879.29,No,No,No
+DEMO00595,58,Month-to-month,No,33.03,1915.74,Yes,No,No
+DEMO00596,42,Month-to-month,DSL,67.31,2827.02,Yes,No,No
+DEMO00597,56,One year,DSL,107.47,6018.32,Yes,Yes,No
+DEMO00598,45,Month-to-month,DSL,65.52,2948.4,Yes,Yes,No
+DEMO00599,46,One year,Fiber optic,101.37,4663.02,No,No,No
+DEMO00600,44,One year,Fiber optic,78.45,3451.8,No,Yes,Yes
+DEMO00601,56,One year,Fiber optic,81.31,4553.36,No,Yes,No
+DEMO00602,53,Two year,Fiber optic,37.94,2010.82,Yes,Yes,No
+DEMO00603,9,One year,No,92.5,832.5,No,Yes,No
+DEMO00604,60,Month-to-month,Fiber optic,61.96,3717.6,No,Yes,No
+DEMO00605,39,Month-to-month,DSL,90.71,3537.69,Yes,No,No
+DEMO00606,23,One year,Fiber optic,50.46,1160.58,No,No,No
+DEMO00607,37,Month-to-month,DSL,74.25,2747.25,Yes,No,No
+DEMO00608,70,Month-to-month,DSL,78.45,5491.5,Yes,Yes,No
+DEMO00609,62,Month-to-month,No,66.3,4110.6,Yes,Yes,No
+DEMO00610,60,One year,Fiber optic,79.71,4782.6,Yes,Yes,No
+DEMO00611,33,Two year,No,63.61,2099.13,No,Yes,No
+DEMO00612,57,One year,Fiber optic,54.42,3101.94,No,Yes,No
+DEMO00613,28,Month-to-month,Fiber optic,108.53,3038.84,Yes,No,Yes
+DEMO00614,50,Month-to-month,Fiber optic,95.17,4758.5,No,No,Yes
+DEMO00615,46,Month-to-month,DSL,51.74,2380.04,Yes,Yes,No
+DEMO00616,18,Month-to-month,DSL,83.64,1505.52,Yes,Yes,Yes
+DEMO00617,19,One year,Fiber optic,52.18,991.42,Yes,Yes,Yes
+DEMO00618,4,One year,DSL,41.57,166.28,No,Yes,No
+DEMO00619,10,Month-to-month,No,94.81,948.1,Yes,Yes,Yes
+DEMO00620,31,Month-to-month,DSL,29.1,902.1,No,Yes,No
+DEMO00621,34,Month-to-month,DSL,92.24,3136.16,Yes,Yes,No
+DEMO00622,12,Two year,Fiber optic,63.93,767.16,No,Yes,No
+DEMO00623,30,One year,DSL,64.92,1947.6,No,No,No
+DEMO00624,44,Month-to-month,No,79.83,3512.52,Yes,Yes,No
+DEMO00625,16,Two year,Fiber optic,83.95,1343.2,Yes,Yes,No
+DEMO00626,24,Month-to-month,DSL,50.17,1204.08,No,Yes,No
+DEMO00627,26,Month-to-month,Fiber optic,87.23,2267.98,No,Yes,Yes
+DEMO00628,36,Two year,Fiber optic,72.72,2617.92,No,Yes,Yes
+DEMO00629,26,Month-to-month,Fiber optic,39.85,1036.1,Yes,No,No
+DEMO00630,53,Month-to-month,Fiber optic,65.92,3493.76,Yes,No,No
+DEMO00631,23,One year,Fiber optic,103.15,2372.45,No,Yes,Yes
+DEMO00632,31,Month-to-month,Fiber optic,110.24,3417.44,No,Yes,No
+DEMO00633,27,One year,DSL,87.22,2354.94,Yes,Yes,No
+DEMO00634,13,Month-to-month,Fiber optic,41.43,538.59,No,Yes,No
+DEMO00635,50,Month-to-month,No,81.77,4088.5,No,Yes,No
+DEMO00636,17,Month-to-month,Fiber optic,90.42,1537.14,Yes,No,No
+DEMO00637,21,Month-to-month,Fiber optic,87.42,1835.82,Yes,Yes,No
+DEMO00638,57,Month-to-month,Fiber optic,88.84,5063.88,Yes,Yes,No
+DEMO00639,69,Month-to-month,Fiber optic,78.72,5431.68,No,Yes,Yes
+DEMO00640,48,Two year,No,68.26,3276.48,No,Yes,No
+DEMO00641,66,Month-to-month,DSL,55.4,3656.4,No,No,No
+DEMO00642,62,Month-to-month,DSL,24.45,1515.9,Yes,Yes,No
+DEMO00643,35,Month-to-month,Fiber optic,78.15,2735.25,No,Yes,No
+DEMO00644,56,Month-to-month,Fiber optic,74.47,4170.32,No,Yes,No
+DEMO00645,23,Month-to-month,Fiber optic,83.38,1917.74,No,No,No
+DEMO00646,33,One year,DSL,37.9,1250.7,No,Yes,No
+DEMO00647,39,Month-to-month,Fiber optic,85.48,3333.72,Yes,Yes,No
+DEMO00648,70,Two year,Fiber optic,119.31,8351.7,No,Yes,No
+DEMO00649,61,Two year,Fiber optic,71.88,4384.68,Yes,Yes,No
+DEMO00650,35,Month-to-month,Fiber optic,68.52,2398.2,Yes,No,Yes
+DEMO00651,47,Month-to-month,Fiber optic,77.42,3638.74,Yes,Yes,No
+DEMO00652,14,Month-to-month,Fiber optic,118.78,1662.92,No,Yes,Yes
+DEMO00653,58,One year,Fiber optic,45.43,2634.94,No,Yes,No
+DEMO00654,40,Month-to-month,Fiber optic,74.88,2995.2,Yes,Yes,No
+DEMO00655,38,Two year,Fiber optic,50.81,1930.78,No,Yes,Yes
+DEMO00656,55,One year,Fiber optic,56.87,3127.85,No,No,No
+DEMO00657,46,Two year,DSL,68.81,3165.26,Yes,Yes,No
+DEMO00658,5,Month-to-month,DSL,102.34,511.7,No,Yes,Yes
+DEMO00659,21,Two year,Fiber optic,113.22,2377.62,Yes,Yes,No
+DEMO00660,12,Month-to-month,No,80.76,969.12,No,No,No
+DEMO00661,53,Month-to-month,Fiber optic,60.96,3230.88,Yes,Yes,No
+DEMO00662,2,Month-to-month,DSL,125.0,250.0,Yes,Yes,Yes
+DEMO00663,14,Two year,Fiber optic,59.74,836.36,No,Yes,Yes
+DEMO00664,43,One year,DSL,56.29,2420.47,Yes,Yes,No
+DEMO00665,50,Two year,Fiber optic,27.4,1370.0,No,No,No
+DEMO00666,36,Month-to-month,Fiber optic,103.51,3726.36,No,Yes,Yes
+DEMO00667,62,Two year,Fiber optic,93.24,5780.88,Yes,Yes,No
+DEMO00668,67,Month-to-month,Fiber optic,125.0,8375.0,No,Yes,No
+DEMO00669,9,Month-to-month,DSL,36.65,329.85,No,Yes,Yes
+DEMO00670,69,Two year,Fiber optic,105.0,7245.0,No,Yes,No
+DEMO00671,44,Month-to-month,No,71.68,3153.92,No,Yes,No
+DEMO00672,46,Month-to-month,Fiber optic,89.35,4110.1,Yes,Yes,No
+DEMO00673,6,One year,Fiber optic,30.45,182.7,Yes,No,Yes
+DEMO00674,45,Month-to-month,DSL,105.23,4735.35,No,No,No
+DEMO00675,52,Month-to-month,DSL,88.88,4621.76,No,Yes,No
+DEMO00676,42,Month-to-month,DSL,69.07,2900.94,No,No,No
+DEMO00677,6,Month-to-month,DSL,85.48,512.88,No,No,No
+DEMO00678,38,Two year,DSL,51.63,1961.94,Yes,Yes,No
+DEMO00679,68,One year,No,56.09,3814.12,No,Yes,No
+DEMO00680,52,Month-to-month,Fiber optic,58.88,3061.76,Yes,Yes,No
+DEMO00681,10,Month-to-month,DSL,25.53,255.3,Yes,Yes,No
+DEMO00682,70,Month-to-month,DSL,90.68,6347.6,No,Yes,No
+DEMO00683,69,One year,DSL,98.6,6803.4,Yes,Yes,No
+DEMO00684,12,Two year,Fiber optic,53.17,638.04,No,No,No
+DEMO00685,58,Two year,Fiber optic,78.36,4544.88,Yes,Yes,No
+DEMO00686,29,Month-to-month,Fiber optic,63.63,1845.27,No,No,No
+DEMO00687,43,Month-to-month,Fiber optic,77.88,3348.84,No,Yes,Yes
+DEMO00688,32,Month-to-month,DSL,54.94,1758.08,No,Yes,Yes
+DEMO00689,57,One year,Fiber optic,48.8,2781.6,No,No,No
+DEMO00690,72,Month-to-month,No,95.25,6858.0,Yes,Yes,No
+DEMO00691,58,One year,Fiber optic,68.47,3971.26,Yes,Yes,No
+DEMO00692,67,One year,DSL,118.53,7941.51,Yes,Yes,No
+DEMO00693,69,Month-to-month,No,71.11,4906.59,Yes,No,No
+DEMO00694,6,Month-to-month,No,47.77,286.62,No,Yes,Yes
+DEMO00695,18,Month-to-month,Fiber optic,99.45,1790.1,No,Yes,No
+DEMO00696,52,Month-to-month,Fiber optic,85.14,4427.28,Yes,Yes,No
+DEMO00697,43,Month-to-month,DSL,87.44,3759.92,Yes,Yes,Yes
+DEMO00698,3,One year,Fiber optic,98.57,295.71,No,Yes,No
+DEMO00699,6,Month-to-month,Fiber optic,54.33,325.98,No,Yes,Yes
+DEMO00700,37,Month-to-month,DSL,66.95,2477.15,Yes,Yes,No
+DEMO00701,44,One year,Fiber optic,65.89,2899.16,No,Yes,No
+DEMO00702,12,One year,No,39.02,468.24,No,Yes,Yes
+DEMO00703,12,Month-to-month,Fiber optic,63.67,764.04,No,No,Yes
+DEMO00704,9,Two year,DSL,102.07,918.63,Yes,Yes,No
+DEMO00705,41,Two year,DSL,75.7,3103.7,No,Yes,No
+DEMO00706,0,One year,No,37.69,0.0,Yes,Yes,Yes
+DEMO00707,41,One year,No,32.66,1339.06,Yes,No,No
+DEMO00708,34,Month-to-month,Fiber optic,109.95,3738.3,No,Yes,Yes
+DEMO00709,34,Two year,Fiber optic,67.83,2306.22,No,Yes,No
+DEMO00710,49,Month-to-month,Fiber optic,54.46,2668.54,Yes,Yes,Yes
+DEMO00711,38,Two year,Fiber optic,63.42,2409.96,No,Yes,No
+DEMO00712,53,One year,DSL,34.54,1830.62,Yes,Yes,No
+DEMO00713,55,Month-to-month,DSL,104.15,5728.25,No,Yes,Yes
+DEMO00714,67,Month-to-month,DSL,60.57,4058.19,No,Yes,No
+DEMO00715,58,One year,No,102.82,5963.56,No,Yes,No
+DEMO00716,37,One year,DSL,71.24,2635.88,No,No,No
+DEMO00717,35,Month-to-month,DSL,104.31,3650.85,No,No,No
+DEMO00718,17,One year,Fiber optic,76.16,1294.72,No,Yes,No
+DEMO00719,43,Two year,DSL,90.48,3890.64,No,No,No
+DEMO00720,10,Month-to-month,DSL,87.26,872.6,No,No,No
+DEMO00721,67,Month-to-month,Fiber optic,84.96,5692.32,Yes,No,No
+DEMO00722,61,Month-to-month,DSL,78.35,4779.35,No,No,No
+DEMO00723,8,One year,Fiber optic,64.41,515.28,Yes,Yes,Yes
+DEMO00724,57,Month-to-month,No,115.97,6610.29,No,Yes,No
+DEMO00725,8,Two year,DSL,48.23,385.84,Yes,Yes,No
+DEMO00726,52,Month-to-month,No,70.1,3645.2,Yes,Yes,No
+DEMO00727,6,One year,No,70.36,422.16,No,Yes,No
+DEMO00728,35,Month-to-month,Fiber optic,79.66,2788.1,Yes,Yes,No
+DEMO00729,48,Month-to-month,Fiber optic,59.69,2865.12,Yes,Yes,No
+DEMO00730,53,One year,Fiber optic,77.55,4110.15,No,No,No
+DEMO00731,30,Month-to-month,Fiber optic,65.95,1978.5,Yes,No,No
+DEMO00732,67,Month-to-month,Fiber optic,32.03,2146.01,Yes,Yes,No
+DEMO00733,56,Two year,DSL,70.23,3932.88,No,Yes,No
+DEMO00734,15,Two year,No,43.59,653.85,Yes,Yes,No
+DEMO00735,48,Two year,Fiber optic,28.37,1361.76,Yes,No,No
+DEMO00736,53,Month-to-month,Fiber optic,73.28,3883.84,Yes,No,No
+DEMO00737,24,One year,DSL,81.71,1961.04,Yes,Yes,No
+DEMO00738,53,Two year,DSL,82.64,4379.92,Yes,Yes,No
+DEMO00739,65,Month-to-month,Fiber optic,83.61,5434.65,Yes,Yes,Yes
+DEMO00740,59,Month-to-month,Fiber optic,23.62,1393.58,No,No,Yes
+DEMO00741,55,Two year,Fiber optic,37.34,2053.7,No,No,No
+DEMO00742,46,Month-to-month,DSL,117.36,5398.56,Yes,Yes,Yes
+DEMO00743,19,One year,DSL,44.87,852.53,Yes,Yes,No
+DEMO00744,58,Two year,Fiber optic,84.66,4910.28,No,Yes,No
+DEMO00745,26,One year,DSL,53.51,1391.26,No,Yes,No
+DEMO00746,38,Month-to-month,No,71.91,2732.58,Yes,No,No
+DEMO00747,22,Month-to-month,DSL,54.8,1205.6,No,No,No
+DEMO00748,22,Month-to-month,DSL,83.48,1836.56,Yes,Yes,Yes
+DEMO00749,11,Month-to-month,DSL,73.28,806.08,No,Yes,No
+DEMO00750,70,One year,Fiber optic,59.24,4146.8,No,Yes,No
+DEMO00751,10,Two year,Fiber optic,44.8,448.0,No,Yes,No
+DEMO00752,6,Month-to-month,Fiber optic,76.43,458.58,Yes,Yes,Yes
+DEMO00753,68,Month-to-month,No,40.89,2780.52,Yes,No,Yes
+DEMO00754,40,Two year,DSL,80.26,3210.4,Yes,No,No
+DEMO00755,31,Month-to-month,Fiber optic,125.0,3875.0,Yes,Yes,No
+DEMO00756,53,Month-to-month,DSL,102.4,5427.2,Yes,No,No
+DEMO00757,27,Month-to-month,DSL,87.24,2355.48,No,No,No
+DEMO00758,9,One year,Fiber optic,67.95,611.55,Yes,Yes,No
+DEMO00759,53,Month-to-month,DSL,23.47,1243.91,No,Yes,No
+DEMO00760,12,One year,Fiber optic,38.27,459.24,Yes,Yes,No
+DEMO00761,40,Month-to-month,Fiber optic,100.79,4031.6,Yes,No,No
+DEMO00762,69,One year,Fiber optic,51.05,3522.45,No,Yes,No
+DEMO00763,68,Month-to-month,Fiber optic,53.22,3618.96,No,Yes,No
+DEMO00764,26,Month-to-month,Fiber optic,66.02,1716.52,Yes,Yes,Yes
+DEMO00765,56,Month-to-month,Fiber optic,44.51,2492.56,No,Yes,Yes
+DEMO00766,44,Month-to-month,DSL,40.56,1784.64,Yes,Yes,Yes
+DEMO00767,34,Month-to-month,DSL,68.79,2338.86,Yes,No,No
+DEMO00768,10,Month-to-month,Fiber optic,48.6,486.0,No,Yes,Yes
+DEMO00769,27,Month-to-month,No,52.22,1409.94,Yes,Yes,Yes
+DEMO00770,47,Month-to-month,DSL,51.25,2408.75,No,No,No
+DEMO00771,72,Two year,Fiber optic,82.54,5942.88,Yes,Yes,No
+DEMO00772,0,Month-to-month,Fiber optic,64.43,0.0,No,Yes,Yes
+DEMO00773,52,Two year,Fiber optic,65.71,3416.92,No,Yes,No
+DEMO00774,61,Two year,Fiber optic,84.33,5144.13,Yes,Yes,No
+DEMO00775,69,Month-to-month,Fiber optic,66.59,4594.71,Yes,Yes,No
+DEMO00776,30,One year,Fiber optic,63.32,1899.6,No,No,No
+DEMO00777,8,Two year,No,81.29,650.32,No,Yes,Yes
+DEMO00778,19,One year,DSL,86.04,1634.76,No,Yes,No
+DEMO00779,62,Month-to-month,No,66.47,4121.14,No,Yes,No
+DEMO00780,64,Month-to-month,DSL,71.93,4603.52,Yes,No,No
+DEMO00781,46,Month-to-month,No,51.24,2357.04,Yes,Yes,No
+DEMO00782,8,Month-to-month,DSL,49.34,394.72,No,No,Yes
+DEMO00783,8,Two year,DSL,88.46,707.68,Yes,Yes,No
+DEMO00784,34,Two year,DSL,80.68,2743.12,No,Yes,No
+DEMO00785,42,Month-to-month,Fiber optic,80.93,3399.06,Yes,Yes,No
+DEMO00786,2,One year,DSL,76.74,153.48,Yes,Yes,No
+DEMO00787,50,Month-to-month,DSL,71.11,3555.5,No,Yes,No
+DEMO00788,39,Two year,Fiber optic,86.71,3381.69,No,No,Yes
+DEMO00789,0,Month-to-month,Fiber optic,92.44,0.0,No,Yes,Yes
+DEMO00790,6,Two year,Fiber optic,91.87,551.22,No,Yes,No
+DEMO00791,33,Two year,No,67.58,2230.14,No,Yes,No
+DEMO00792,52,Month-to-month,Fiber optic,103.29,5371.08,No,Yes,No
+DEMO00793,60,Month-to-month,DSL,75.48,4528.8,No,Yes,No
+DEMO00794,31,Two year,DSL,85.18,2640.58,No,Yes,No
+DEMO00795,21,Month-to-month,No,76.77,1612.17,No,Yes,Yes
+DEMO00796,70,Month-to-month,DSL,75.93,5315.1,No,Yes,No
+DEMO00797,33,Two year,Fiber optic,52.34,1727.22,No,Yes,Yes
+DEMO00798,23,One year,No,86.83,1997.09,Yes,Yes,No
+DEMO00799,32,Month-to-month,No,125.0,4000.0,No,Yes,Yes
+DEMO00800,0,Month-to-month,Fiber optic,61.0,0.0,Yes,Yes,No
+DEMO00801,22,Month-to-month,Fiber optic,71.7,1577.4,Yes,No,Yes
+DEMO00802,37,Two year,Fiber optic,59.29,2193.73,No,Yes,No
+DEMO00803,67,Month-to-month,Fiber optic,58.29,3905.43,Yes,No,No
+DEMO00804,53,Month-to-month,DSL,107.07,5674.71,No,Yes,No
+DEMO00805,57,Month-to-month,DSL,53.85,3069.45,No,Yes,No
+DEMO00806,39,Two year,Fiber optic,58.62,2286.18,Yes,Yes,No
+DEMO00807,8,Month-to-month,DSL,31.9,255.2,No,Yes,No
+DEMO00808,28,Two year,Fiber optic,51.82,1450.96,Yes,No,No
+DEMO00809,72,One year,DSL,29.0,2088.0,No,No,No
+DEMO00810,3,Two year,No,85.16,255.48,No,Yes,Yes
+DEMO00811,64,Two year,Fiber optic,125.0,8000.0,Yes,Yes,No
+DEMO00812,49,Two year,Fiber optic,61.2,2998.8,Yes,Yes,No
+DEMO00813,20,Two year,Fiber optic,30.0,600.0,Yes,Yes,No
+DEMO00814,56,Month-to-month,DSL,91.6,5129.6,Yes,No,No
+DEMO00815,61,One year,Fiber optic,52.55,3205.55,Yes,Yes,No
+DEMO00816,3,Month-to-month,DSL,101.18,303.54,No,Yes,No
+DEMO00817,7,Month-to-month,No,63.23,442.61,Yes,No,No
+DEMO00818,48,Two year,Fiber optic,54.84,2632.32,No,No,No
+DEMO00819,72,Two year,No,65.73,4732.56,Yes,Yes,No
+DEMO00820,1,One year,No,88.19,88.19,No,Yes,No
+DEMO00821,48,Month-to-month,No,64.54,3097.92,Yes,No,No
+DEMO00822,9,Month-to-month,DSL,58.08,522.72,No,Yes,No
+DEMO00823,47,Month-to-month,No,65.23,3065.81,No,Yes,No
+DEMO00824,45,Month-to-month,Fiber optic,39.48,1776.6,Yes,Yes,No
+DEMO00825,6,Month-to-month,Fiber optic,79.53,477.18,No,No,No
+DEMO00826,49,Month-to-month,Fiber optic,27.12,1328.88,Yes,No,No
+DEMO00827,65,Month-to-month,DSL,59.34,3857.1,No,No,No
+DEMO00828,63,One year,DSL,88.23,5558.49,No,Yes,No
+DEMO00829,2,Month-to-month,DSL,77.27,154.54,No,Yes,No
+DEMO00830,17,Two year,DSL,84.17,1430.89,Yes,Yes,No
+DEMO00831,17,One year,Fiber optic,68.44,1163.48,Yes,No,No
+DEMO00832,33,Month-to-month,No,98.07,3236.31,Yes,Yes,No
+DEMO00833,10,Month-to-month,Fiber optic,92.19,921.9,Yes,Yes,Yes
+DEMO00834,62,Month-to-month,Fiber optic,80.71,5004.02,Yes,No,Yes
+DEMO00835,56,Two year,Fiber optic,92.26,5166.56,No,Yes,Yes
+DEMO00836,59,Month-to-month,Fiber optic,88.01,5192.59,No,No,No
+DEMO00837,14,Month-to-month,DSL,59.45,832.3,No,Yes,No
+DEMO00838,1,Two year,Fiber optic,37.75,37.75,Yes,No,No
+DEMO00839,66,Two year,DSL,80.09,5285.94,Yes,Yes,No
+DEMO00840,21,Month-to-month,Fiber optic,83.11,1745.31,No,Yes,No
+DEMO00841,47,Month-to-month,Fiber optic,96.17,4519.99,Yes,Yes,No
+DEMO00842,66,Month-to-month,Fiber optic,47.53,3136.98,Yes,Yes,No
+DEMO00843,2,Month-to-month,No,48.25,96.5,No,Yes,No
+DEMO00844,0,Month-to-month,DSL,81.04,0.0,No,Yes,Yes
+DEMO00845,0,One year,No,68.29,0.0,No,Yes,No
+DEMO00846,11,Two year,Fiber optic,24.74,272.14,Yes,No,No
+DEMO00847,3,Month-to-month,Fiber optic,79.0,237.0,No,Yes,Yes
+DEMO00848,59,One year,Fiber optic,25.54,1506.86,Yes,No,No
+DEMO00849,44,Month-to-month,No,47.31,2081.64,Yes,No,No
+DEMO00850,71,Two year,No,102.44,7273.24,No,Yes,No
+DEMO00851,58,One year,Fiber optic,113.8,6600.4,Yes,No,No
+DEMO00852,70,Two year,Fiber optic,40.82,2857.4,No,Yes,No
+DEMO00853,17,Two year,Fiber optic,62.09,1055.53,Yes,Yes,No
+DEMO00854,21,Month-to-month,Fiber optic,71.02,1491.42,Yes,Yes,Yes
+DEMO00855,62,Month-to-month,No,112.75,6990.5,No,No,No
+DEMO00856,17,Month-to-month,Fiber optic,58.17,988.89,Yes,Yes,Yes
+DEMO00857,4,Month-to-month,Fiber optic,58.55,234.2,No,Yes,Yes
+DEMO00858,48,Two year,DSL,107.17,5144.16,Yes,No,No
+DEMO00859,58,Month-to-month,DSL,61.01,3538.58,No,Yes,No
+DEMO00860,70,One year,No,87.33,6113.1,Yes,No,No
+DEMO00861,67,Month-to-month,Fiber optic,34.55,2314.85,Yes,No,Yes
+DEMO00862,8,Month-to-month,Fiber optic,65.89,527.12,No,No,No
+DEMO00863,56,Month-to-month,DSL,30.17,1689.52,Yes,No,No
+DEMO00864,61,One year,Fiber optic,44.67,2724.87,Yes,No,No
+DEMO00865,50,One year,Fiber optic,90.14,4507.0,No,Yes,Yes
+DEMO00866,59,Month-to-month,No,68.8,4059.2,No,No,No
+DEMO00867,61,Month-to-month,DSL,62.34,3802.74,No,No,No
+DEMO00868,32,One year,Fiber optic,52.03,1664.96,No,Yes,No
+DEMO00869,2,Month-to-month,Fiber optic,64.7,129.4,No,Yes,No
+DEMO00870,33,Two year,Fiber optic,77.23,2548.59,No,No,No
+DEMO00871,14,Month-to-month,Fiber optic,93.59,1310.26,No,Yes,Yes
+DEMO00872,8,Month-to-month,Fiber optic,18.0,144.0,Yes,Yes,Yes
+DEMO00873,9,Month-to-month,Fiber optic,50.04,450.36,Yes,Yes,No
+DEMO00874,50,Month-to-month,Fiber optic,73.82,3691.0,No,Yes,No
+DEMO00875,36,Month-to-month,Fiber optic,67.63,2434.68,No,No,No
+DEMO00876,39,Month-to-month,Fiber optic,79.68,3107.52,No,Yes,Yes
+DEMO00877,54,Two year,Fiber optic,76.42,4126.68,Yes,No,Yes
+DEMO00878,40,Month-to-month,Fiber optic,62.68,2507.2,Yes,No,Yes
+DEMO00879,45,Month-to-month,DSL,57.36,2581.2,No,Yes,No
+DEMO00880,6,Month-to-month,Fiber optic,64.11,384.66,No,No,No
+DEMO00881,62,Month-to-month,No,97.57,6049.34,Yes,Yes,No
+DEMO00882,32,One year,DSL,52.43,1677.76,No,No,No
+DEMO00883,11,Month-to-month,Fiber optic,68.49,753.39,No,No,Yes
+DEMO00884,59,One year,DSL,74.4,4389.6,No,Yes,No
+DEMO00885,53,Month-to-month,Fiber optic,107.45,5694.85,Yes,No,Yes
+DEMO00886,3,Two year,DSL,62.79,188.37,No,Yes,No
+DEMO00887,14,Month-to-month,Fiber optic,93.01,1302.14,No,Yes,No
+DEMO00888,1,Two year,DSL,99.57,99.57,No,No,No
+DEMO00889,19,Month-to-month,Fiber optic,68.47,1300.93,Yes,Yes,No
+DEMO00890,7,Month-to-month,No,64.94,454.58,No,Yes,No
+DEMO00891,51,Two year,Fiber optic,62.1,3167.1,No,Yes,No
+DEMO00892,38,One year,No,63.86,2426.68,Yes,Yes,No
+DEMO00893,71,One year,No,90.5,6425.5,No,No,No
+DEMO00894,54,Month-to-month,No,75.54,4079.16,No,Yes,No
+DEMO00895,44,One year,DSL,75.65,3328.6,No,Yes,No
+DEMO00896,37,Two year,Fiber optic,42.99,1590.63,Yes,Yes,No
+DEMO00897,3,One year,DSL,46.78,140.34,No,No,No
+DEMO00898,5,Month-to-month,Fiber optic,121.44,607.2,Yes,Yes,No
+DEMO00899,44,One year,No,65.73,2892.12,No,Yes,No
+DEMO00900,0,One year,Fiber optic,51.41,0.0,No,Yes,No
+DEMO00901,3,Two year,Fiber optic,104.35,313.05,Yes,Yes,No
+DEMO00902,15,Month-to-month,Fiber optic,76.76,1151.4,Yes,No,No
+DEMO00903,64,Month-to-month,Fiber optic,83.88,5368.32,Yes,Yes,No
+DEMO00904,33,Two year,Fiber optic,66.69,2200.77,No,Yes,No
+DEMO00905,51,Month-to-month,Fiber optic,62.35,3179.85,No,No,No
+DEMO00906,30,One year,No,65.93,1977.9,No,Yes,Yes
+DEMO00907,12,Month-to-month,DSL,36.81,441.72,Yes,Yes,No
+DEMO00908,27,Month-to-month,DSL,67.89,1833.03,Yes,Yes,Yes
+DEMO00909,6,One year,Fiber optic,77.1,462.6,Yes,Yes,No
+DEMO00910,56,Month-to-month,No,114.41,6406.96,No,No,No
+DEMO00911,13,Month-to-month,DSL,72.06,936.78,No,No,Yes
+DEMO00912,27,One year,DSL,18.0,486.0,No,No,No
+DEMO00913,71,One year,DSL,67.74,4809.54,Yes,No,No
+DEMO00914,43,Two year,No,125.0,5375.0,No,Yes,Yes
+DEMO00915,33,Month-to-month,DSL,90.79,2996.07,Yes,Yes,No
+DEMO00916,39,Month-to-month,Fiber optic,50.54,1971.06,No,Yes,No
+DEMO00917,57,Two year,No,84.19,4798.83,No,No,No
+DEMO00918,18,Month-to-month,DSL,52.19,939.42,No,No,No
+DEMO00919,46,Month-to-month,Fiber optic,37.51,1725.46,No,Yes,No
+DEMO00920,63,Month-to-month,Fiber optic,61.64,3883.32,Yes,No,No
+DEMO00921,41,Month-to-month,Fiber optic,72.2,2960.2,No,No,Yes
+DEMO00922,32,Two year,DSL,25.07,802.24,Yes,No,No
+DEMO00923,10,One year,Fiber optic,42.42,424.2,No,No,No
+DEMO00924,18,One year,DSL,70.25,1264.5,Yes,Yes,No
+DEMO00925,69,Month-to-month,Fiber optic,60.2,4153.8,Yes,Yes,No
+DEMO00926,39,Month-to-month,Fiber optic,79.48,3099.72,Yes,Yes,Yes
+DEMO00927,21,Month-to-month,DSL,40.85,857.85,Yes,Yes,No
+DEMO00928,30,Month-to-month,Fiber optic,87.14,2614.2,No,No,No
+DEMO00929,42,Month-to-month,No,41.59,1746.78,No,Yes,Yes
+DEMO00930,39,Month-to-month,DSL,109.43,4267.77,Yes,Yes,Yes
+DEMO00931,51,Month-to-month,DSL,28.82,1469.82,No,Yes,Yes
+DEMO00932,18,One year,Fiber optic,43.78,788.04,No,Yes,No
+DEMO00933,47,One year,DSL,80.02,3760.94,Yes,Yes,No
+DEMO00934,32,Month-to-month,DSL,109.94,3518.08,Yes,Yes,No
+DEMO00935,68,Month-to-month,Fiber optic,77.56,5274.08,No,No,No
+DEMO00936,11,One year,DSL,83.51,918.61,No,Yes,Yes
+DEMO00937,10,One year,Fiber optic,70.42,704.2,Yes,Yes,No
+DEMO00938,33,Two year,Fiber optic,45.37,1497.21,No,Yes,No
+DEMO00939,37,Month-to-month,Fiber optic,58.24,2154.88,Yes,Yes,Yes
+DEMO00940,50,Two year,DSL,40.91,2045.5,Yes,No,Yes
+DEMO00941,29,Month-to-month,No,39.31,1139.99,No,No,No
+DEMO00942,66,Month-to-month,DSL,79.64,5256.24,No,Yes,Yes
+DEMO00943,34,Month-to-month,Fiber optic,43.04,1463.36,No,No,No
+DEMO00944,9,Month-to-month,DSL,77.67,699.03,Yes,No,No
+DEMO00945,8,Month-to-month,Fiber optic,38.76,310.08,Yes,Yes,No
+DEMO00946,71,Month-to-month,DSL,77.11,5474.81,Yes,Yes,Yes
+DEMO00947,9,One year,DSL,58.27,524.43,Yes,Yes,Yes
+DEMO00948,69,Month-to-month,Fiber optic,103.76,7159.44,Yes,No,No
+DEMO00949,20,Month-to-month,DSL,77.77,1555.4,No,Yes,No
+DEMO00950,6,Month-to-month,DSL,99.66,597.96,No,Yes,Yes
+DEMO00951,22,Month-to-month,Fiber optic,51.86,1140.92,No,No,No
+DEMO00952,44,Month-to-month,No,71.35,3139.4,Yes,No,Yes
+DEMO00953,31,Month-to-month,DSL,46.45,1439.95,Yes,No,No
+DEMO00954,57,Month-to-month,No,60.07,3423.99,No,No,No
+DEMO00955,44,One year,Fiber optic,63.71,2803.24,Yes,Yes,No
+DEMO00956,29,Two year,No,52.58,1524.82,No,No,No
+DEMO00957,46,Month-to-month,Fiber optic,40.83,1878.18,Yes,Yes,No
+DEMO00958,70,One year,Fiber optic,36.08,2525.6,No,Yes,Yes
+DEMO00959,30,Two year,Fiber optic,18.0,540.0,No,No,No
+DEMO00960,11,Two year,Fiber optic,44.65,491.15,No,Yes,No
+DEMO00961,29,One year,No,85.06,2466.74,No,Yes,No
+DEMO00962,61,Two year,DSL,31.64,1930.04,No,Yes,No
+DEMO00963,15,Two year,DSL,37.17,557.55,Yes,Yes,No
+DEMO00964,69,One year,DSL,112.98,7795.62,No,Yes,No
+DEMO00965,42,Month-to-month,No,54.72,2298.24,No,Yes,No
+DEMO00966,43,Month-to-month,Fiber optic,77.71,3341.53,No,No,Yes
+DEMO00967,23,Month-to-month,Fiber optic,85.42,1964.66,No,No,Yes
+DEMO00968,67,Month-to-month,No,85.9,5755.3,Yes,Yes,No
+DEMO00969,2,Month-to-month,No,33.46,66.92,No,Yes,No
+DEMO00970,21,Month-to-month,DSL,64.45,1353.45,No,No,No
+DEMO00971,30,One year,Fiber optic,31.16,934.8,Yes,Yes,Yes
+DEMO00972,34,One year,No,125.0,4250.0,Yes,Yes,Yes
+DEMO00973,34,Two year,DSL,31.72,1078.48,Yes,Yes,No
+DEMO00974,10,Month-to-month,Fiber optic,44.85,448.5,No,Yes,Yes
+DEMO00975,16,Month-to-month,DSL,45.03,720.48,Yes,Yes,Yes
+DEMO00976,6,One year,Fiber optic,34.08,204.48,Yes,No,Yes
+DEMO00977,41,Two year,Fiber optic,102.46,4200.86,Yes,No,No
+DEMO00978,25,Two year,DSL,125.0,3125.0,No,Yes,No
+DEMO00979,41,Two year,DSL,58.58,2401.78,Yes,Yes,No
+DEMO00980,43,Two year,DSL,38.31,1647.33,Yes,Yes,No
+DEMO00981,51,Month-to-month,DSL,18.0,918.0,No,Yes,No
+DEMO00982,39,Month-to-month,Fiber optic,64.14,2501.46,Yes,No,Yes
+DEMO00983,47,Month-to-month,DSL,62.41,2933.27,No,Yes,No
+DEMO00984,42,One year,DSL,54.37,2283.54,No,No,No
+DEMO00985,47,Two year,Fiber optic,75.31,3539.57,Yes,Yes,No
+DEMO00986,45,Month-to-month,Fiber optic,79.48,3576.6,No,Yes,Yes
+DEMO00987,23,One year,Fiber optic,77.75,1788.25,Yes,Yes,No
+DEMO00988,17,Month-to-month,No,62.41,1060.97,Yes,Yes,No
+DEMO00989,57,Month-to-month,Fiber optic,43.56,2482.92,Yes,No,No
+DEMO00990,25,Month-to-month,No,85.98,2149.5,Yes,No,Yes
+DEMO00991,40,Month-to-month,DSL,70.3,2812.0,Yes,Yes,No
+DEMO00992,14,Two year,Fiber optic,91.32,1278.48,No,Yes,Yes
+DEMO00993,31,Month-to-month,No,88.96,2757.76,Yes,No,No
+DEMO00994,38,Two year,No,35.88,1363.44,Yes,No,No
+DEMO00995,45,One year,Fiber optic,35.58,1601.1,No,Yes,No
+DEMO00996,38,Month-to-month,Fiber optic,51.87,1971.06,No,Yes,No
+DEMO00997,26,Month-to-month,DSL,44.65,1160.9,Yes,Yes,Yes
+DEMO00998,70,Two year,Fiber optic,88.13,6169.1,Yes,Yes,No
+DEMO00999,37,Month-to-month,Fiber optic,78.43,2901.91,Yes,Yes,No
+DEMO01000,59,Two year,No,96.38,5686.42,Yes,Yes,No
+DEMO01001,53,Month-to-month,Fiber optic,79.52,4214.56,No,Yes,No
+DEMO01002,40,One year,DSL,75.01,3000.4,No,Yes,No
+DEMO01003,64,Two year,Fiber optic,98.79,6322.56,Yes,Yes,No
+DEMO01004,9,Month-to-month,DSL,81.27,731.43,Yes,No,No
+DEMO01005,67,Month-to-month,DSL,71.63,4799.21,No,Yes,No
+DEMO01006,62,Two year,DSL,105.53,6542.86,No,Yes,No
+DEMO01007,36,Month-to-month,Fiber optic,72.76,2619.36,Yes,Yes,No
+DEMO01008,53,Month-to-month,DSL,62.7,3323.1,Yes,Yes,Yes
+DEMO01009,37,Month-to-month,DSL,49.89,1845.93,No,No,No
+DEMO01010,19,Month-to-month,DSL,86.87,1650.53,No,Yes,No
+DEMO01011,58,One year,No,99.69,5782.02,Yes,Yes,No
+DEMO01012,17,One year,Fiber optic,68.79,1169.43,Yes,No,Yes
+DEMO01013,22,Month-to-month,DSL,101.39,2230.58,Yes,No,No
+DEMO01014,37,Two year,DSL,22.72,840.64,Yes,No,No
+DEMO01015,61,Month-to-month,Fiber optic,68.67,4188.87,No,Yes,No
+DEMO01016,28,Month-to-month,DSL,69.04,1933.12,No,Yes,No
+DEMO01017,36,One year,Fiber optic,52.55,1891.8,No,No,No
+DEMO01018,3,Two year,Fiber optic,125.0,375.0,Yes,Yes,No
+DEMO01019,8,Month-to-month,No,68.41,547.28,Yes,No,No
+DEMO01020,4,Month-to-month,DSL,60.21,240.84,No,No,Yes
+DEMO01021,5,Month-to-month,Fiber optic,70.62,353.1,No,Yes,No
+DEMO01022,63,Two year,DSL,21.93,1381.59,Yes,Yes,No
+DEMO01023,61,Month-to-month,No,51.76,3157.36,Yes,Yes,No
+DEMO01024,59,Month-to-month,No,93.6,5522.4,No,Yes,No
+DEMO01025,4,One year,Fiber optic,54.91,219.64,No,No,No
+DEMO01026,5,Month-to-month,Fiber optic,50.11,250.55,No,No,No
+DEMO01027,20,Month-to-month,DSL,101.43,2028.6,No,Yes,Yes
+DEMO01028,41,Month-to-month,Fiber optic,102.17,4188.97,No,No,Yes
+DEMO01029,24,Month-to-month,Fiber optic,82.41,1977.84,No,Yes,Yes
+DEMO01030,35,Month-to-month,DSL,59.08,2067.8,Yes,No,No
+DEMO01031,12,Two year,Fiber optic,64.25,771.0,No,Yes,No
+DEMO01032,53,One year,Fiber optic,50.7,2687.1,No,No,Yes
+DEMO01033,22,One year,Fiber optic,46.13,1014.86,Yes,No,No
+DEMO01034,4,Two year,Fiber optic,44.93,179.72,No,Yes,Yes
+DEMO01035,54,Month-to-month,Fiber optic,55.17,2979.18,Yes,Yes,No
+DEMO01036,65,Month-to-month,Fiber optic,45.17,2936.05,Yes,No,No
+DEMO01037,1,Two year,DSL,32.47,32.47,Yes,Yes,No
+DEMO01038,31,Month-to-month,DSL,75.27,2333.37,No,No,No
+DEMO01039,60,One year,DSL,75.63,4537.8,No,No,No
+DEMO01040,51,One year,Fiber optic,110.82,5651.82,No,No,No
+DEMO01041,62,Month-to-month,Fiber optic,53.96,3345.52,No,Yes,Yes
+DEMO01042,30,Month-to-month,Fiber optic,77.11,2313.3,No,Yes,No
+DEMO01043,27,Month-to-month,DSL,77.51,2092.77,No,No,Yes
+DEMO01044,51,Month-to-month,DSL,63.91,3259.41,No,Yes,No
+DEMO01045,11,Month-to-month,Fiber optic,87.86,966.46,Yes,Yes,Yes
+DEMO01046,17,Month-to-month,DSL,88.61,1506.37,No,Yes,No
+DEMO01047,43,One year,DSL,77.86,3347.98,No,No,No
+DEMO01048,48,Two year,Fiber optic,63.86,3065.28,No,Yes,Yes
+DEMO01049,8,Two year,DSL,61.42,491.36,Yes,Yes,Yes
+DEMO01050,37,Month-to-month,Fiber optic,37.17,1375.29,No,Yes,Yes
+DEMO01051,26,Month-to-month,Fiber optic,50.66,1317.16,No,No,Yes
+DEMO01052,36,Month-to-month,Fiber optic,55.07,1982.52,Yes,Yes,No
+DEMO01053,69,Month-to-month,DSL,43.02,2968.38,No,No,No
+DEMO01054,5,Two year,Fiber optic,80.56,402.8,Yes,No,Yes
+DEMO01055,72,Month-to-month,No,98.72,7107.84,Yes,No,No
+DEMO01056,32,Month-to-month,Fiber optic,48.21,1542.72,Yes,No,Yes
+DEMO01057,56,Two year,Fiber optic,76.8,4300.8,No,Yes,No
+DEMO01058,30,Month-to-month,Fiber optic,45.18,1355.4,No,No,Yes
+DEMO01059,22,Month-to-month,Fiber optic,62.68,1378.96,Yes,Yes,No
+DEMO01060,56,Month-to-month,Fiber optic,53.43,2992.08,No,No,No
+DEMO01061,50,One year,Fiber optic,84.45,4222.5,Yes,Yes,No
+DEMO01062,10,One year,DSL,53.71,537.1,No,No,No
+DEMO01063,51,Month-to-month,DSL,94.28,4808.28,No,No,No
+DEMO01064,54,Two year,Fiber optic,64.1,3461.4,No,Yes,No
+DEMO01065,28,Two year,DSL,54.41,1523.48,No,No,No
+DEMO01066,67,Two year,Fiber optic,39.92,2674.64,No,Yes,No
+DEMO01067,46,Month-to-month,Fiber optic,76.08,3499.68,No,Yes,No
+DEMO01068,24,Month-to-month,No,91.49,2195.76,Yes,Yes,Yes
+DEMO01069,0,Two year,DSL,76.56,0.0,Yes,Yes,No
+DEMO01070,49,Month-to-month,Fiber optic,123.73,6062.77,Yes,Yes,No
+DEMO01071,15,One year,Fiber optic,104.31,1564.65,No,No,No
+DEMO01072,55,One year,DSL,62.62,3444.1,No,Yes,No
+DEMO01073,38,Month-to-month,DSL,62.37,2370.06,No,Yes,No
+DEMO01074,34,One year,DSL,81.27,2763.18,Yes,No,No
+DEMO01075,11,Two year,DSL,49.89,548.79,Yes,No,No
+DEMO01076,51,One year,DSL,97.99,4997.49,No,Yes,No
+DEMO01077,12,Month-to-month,Fiber optic,78.68,944.16,No,No,Yes
+DEMO01078,30,Two year,Fiber optic,76.16,2284.8,Yes,Yes,No
+DEMO01079,61,Month-to-month,DSL,86.49,5275.89,Yes,Yes,No
+DEMO01080,67,One year,DSL,111.35,7460.45,Yes,Yes,No
+DEMO01081,72,Two year,DSL,74.1,5335.2,No,No,No
+DEMO01082,69,One year,Fiber optic,67.29,4643.01,Yes,Yes,No
+DEMO01083,40,Month-to-month,DSL,106.21,4248.4,Yes,Yes,No
+DEMO01084,14,Month-to-month,Fiber optic,93.22,1305.08,No,No,Yes
+DEMO01085,61,Month-to-month,DSL,62.3,3800.3,Yes,Yes,No
+DEMO01086,58,Month-to-month,DSL,70.12,4066.96,Yes,Yes,No
+DEMO01087,72,Month-to-month,No,74.69,5377.68,Yes,No,No
+DEMO01088,47,One year,DSL,78.68,3697.96,No,No,No
+DEMO01089,10,Month-to-month,DSL,37.44,374.4,Yes,Yes,Yes
+DEMO01090,36,One year,DSL,32.98,1187.28,Yes,Yes,No
+DEMO01091,32,Two year,No,48.7,1558.4,Yes,No,No
+DEMO01092,61,Month-to-month,Fiber optic,46.85,2857.85,No,Yes,Yes
+DEMO01093,28,One year,Fiber optic,54.55,1527.4,No,Yes,No
+DEMO01094,23,One year,No,85.23,1960.29,Yes,Yes,No
+DEMO01095,5,Month-to-month,DSL,65.95,329.75,Yes,Yes,Yes
+DEMO01096,60,Month-to-month,No,74.71,4482.6,Yes,No,No
+DEMO01097,55,One year,DSL,40.62,2234.1,No,Yes,No
+DEMO01098,3,Two year,Fiber optic,58.92,176.76,No,Yes,No
+DEMO01099,31,One year,Fiber optic,84.09,2606.79,No,Yes,No
+DEMO01100,35,Two year,Fiber optic,84.28,2949.8,Yes,Yes,No
+DEMO01101,34,Two year,No,52.61,1788.74,No,Yes,No
+DEMO01102,67,Month-to-month,DSL,73.88,4949.96,No,No,No
+DEMO01103,10,One year,No,122.77,1227.7,Yes,No,No
+DEMO01104,22,Month-to-month,DSL,69.58,1530.76,Yes,Yes,No
+DEMO01105,13,Two year,Fiber optic,53.36,693.68,Yes,Yes,No
+DEMO01106,17,Month-to-month,No,65.83,1119.11,No,Yes,No
+DEMO01107,66,Month-to-month,DSL,72.21,4765.86,No,Yes,No
+DEMO01108,68,Two year,No,66.37,4513.16,No,Yes,No
+DEMO01109,3,Month-to-month,Fiber optic,69.25,207.75,No,Yes,Yes
+DEMO01110,46,One year,Fiber optic,35.36,1626.56,Yes,No,No
+DEMO01111,16,Month-to-month,DSL,46.9,750.4,Yes,No,No
+DEMO01112,14,Two year,Fiber optic,66.42,929.88,Yes,Yes,No
+DEMO01113,21,Two year,Fiber optic,66.03,1386.63,No,No,Yes
+DEMO01114,14,Month-to-month,Fiber optic,56.41,789.74,No,Yes,Yes
+DEMO01115,35,One year,DSL,65.75,2301.25,Yes,Yes,No
+DEMO01116,72,Month-to-month,DSL,71.46,5145.12,Yes,No,No
+DEMO01117,42,One year,No,91.35,3836.7,No,Yes,No
+DEMO01118,52,One year,DSL,67.62,3516.24,No,Yes,No
+DEMO01119,36,Two year,Fiber optic,79.58,2864.88,No,No,No
+DEMO01120,1,Month-to-month,No,57.0,57.0,Yes,Yes,Yes
+DEMO01121,6,Month-to-month,DSL,83.73,502.38,No,No,Yes
+DEMO01122,19,One year,DSL,79.02,1501.38,No,Yes,No
+DEMO01123,17,One year,Fiber optic,90.78,1543.26,No,No,Yes
+DEMO01124,61,Month-to-month,DSL,87.12,5314.32,No,Yes,Yes
+DEMO01125,61,Month-to-month,Fiber optic,84.13,5131.93,No,Yes,No
+DEMO01126,62,Month-to-month,Fiber optic,67.64,4193.68,No,Yes,Yes
+DEMO01127,46,Two year,Fiber optic,75.88,3490.48,No,No,No
+DEMO01128,40,Month-to-month,DSL,95.52,3820.8,Yes,Yes,No
+DEMO01129,47,Month-to-month,Fiber optic,54.35,2554.45,Yes,No,No
+DEMO01130,29,Two year,Fiber optic,54.92,1592.68,No,Yes,No
+DEMO01131,48,Month-to-month,DSL,74.35,3568.8,No,Yes,No
+DEMO01132,57,One year,Fiber optic,79.97,4558.29,Yes,Yes,Yes
+DEMO01133,55,Month-to-month,No,50.22,2762.1,Yes,Yes,No
+DEMO01134,44,Two year,Fiber optic,68.21,3001.24,No,No,No
+DEMO01135,4,One year,Fiber optic,67.74,270.96,No,Yes,No
+DEMO01136,52,Two year,DSL,18.0,936.0,No,No,No
+DEMO01137,26,Month-to-month,DSL,64.73,1682.98,No,Yes,Yes
+DEMO01138,54,Month-to-month,DSL,66.22,3575.88,No,Yes,No
+DEMO01139,39,One year,DSL,66.15,2579.85,No,Yes,Yes
+DEMO01140,64,Month-to-month,No,103.98,6654.72,Yes,No,No
+DEMO01141,24,Month-to-month,DSL,40.82,979.68,Yes,No,No
+DEMO01142,67,Month-to-month,Fiber optic,50.21,3364.07,No,Yes,No
+DEMO01143,61,Two year,DSL,18.0,1098.0,Yes,Yes,No
+DEMO01144,24,One year,DSL,58.46,1403.04,No,Yes,Yes
+DEMO01145,35,One year,Fiber optic,60.5,2117.5,No,Yes,No
+DEMO01146,38,One year,DSL,57.76,2194.88,No,Yes,No
+DEMO01147,56,Month-to-month,Fiber optic,96.58,5408.48,Yes,Yes,No
+DEMO01148,50,Month-to-month,No,90.65,4532.5,No,No,Yes
+DEMO01149,62,Month-to-month,No,71.87,4455.94,Yes,No,No
+DEMO01150,27,One year,DSL,61.11,1649.97,No,No,No
+DEMO01151,36,Month-to-month,Fiber optic,94.63,3406.68,Yes,No,Yes
+DEMO01152,31,Two year,DSL,69.53,2155.43,No,Yes,No
+DEMO01153,66,Two year,No,50.36,3323.76,No,No,No
+DEMO01154,22,Month-to-month,Fiber optic,28.81,633.82,Yes,Yes,No
+DEMO01155,42,One year,DSL,59.41,2495.22,Yes,Yes,No
+DEMO01156,8,Month-to-month,DSL,88.11,704.88,No,Yes,Yes
+DEMO01157,62,Two year,DSL,124.64,7727.68,Yes,Yes,No
+DEMO01158,28,Two year,DSL,71.48,2001.44,Yes,No,No
+DEMO01159,24,Two year,No,51.63,1239.12,No,No,No
+DEMO01160,42,Month-to-month,Fiber optic,41.56,1745.52,No,Yes,No
+DEMO01161,36,Month-to-month,No,83.25,2997.0,No,Yes,Yes
+DEMO01162,61,Month-to-month,DSL,27.65,1686.65,Yes,No,No
+DEMO01163,38,Month-to-month,Fiber optic,83.21,3161.98,No,Yes,No
+DEMO01164,37,Month-to-month,DSL,89.63,3316.31,No,No,No
+DEMO01165,7,Month-to-month,Fiber optic,80.47,563.29,No,No,No
+DEMO01166,1,Two year,DSL,64.73,64.73,Yes,Yes,No
+DEMO01167,29,Month-to-month,DSL,83.56,2423.24,Yes,Yes,No
+DEMO01168,72,Month-to-month,Fiber optic,74.1,5335.2,Yes,Yes,Yes
+DEMO01169,66,Two year,DSL,51.33,3387.78,No,Yes,No
+DEMO01170,45,One year,Fiber optic,114.41,5148.45,Yes,Yes,No
+DEMO01171,46,One year,Fiber optic,61.56,2831.76,No,Yes,No
+DEMO01172,28,One year,DSL,88.62,2481.36,Yes,Yes,No
+DEMO01173,12,Two year,No,18.0,216.0,Yes,Yes,No
+DEMO01174,0,One year,Fiber optic,100.64,0.0,Yes,Yes,No
+DEMO01175,24,Month-to-month,Fiber optic,105.25,2526.0,No,No,Yes
+DEMO01176,23,One year,Fiber optic,70.72,1626.56,No,Yes,No
+DEMO01177,13,Month-to-month,Fiber optic,83.41,1084.33,Yes,No,Yes
+DEMO01178,18,Month-to-month,Fiber optic,83.4,1501.2,Yes,Yes,No
+DEMO01179,1,Month-to-month,No,54.57,54.57,Yes,Yes,Yes
+DEMO01180,44,Month-to-month,Fiber optic,83.13,3657.72,No,Yes,No
+DEMO01181,67,One year,DSL,50.59,3389.53,Yes,No,No
+DEMO01182,50,Month-to-month,DSL,55.39,2769.5,No,Yes,No
+DEMO01183,32,Month-to-month,Fiber optic,97.05,3105.6,Yes,Yes,Yes
+DEMO01184,30,Month-to-month,DSL,93.39,2801.7,Yes,Yes,No
+DEMO01185,22,Two year,DSL,53.05,1167.1,No,No,No
+DEMO01186,10,Month-to-month,DSL,52.39,523.9,No,Yes,No
+DEMO01187,43,One year,Fiber optic,54.51,2343.93,Yes,Yes,No
+DEMO01188,41,Two year,DSL,87.58,3590.78,No,No,No
+DEMO01189,0,Month-to-month,Fiber optic,46.0,0.0,Yes,Yes,Yes
+DEMO01190,30,One year,Fiber optic,78.56,2356.8,Yes,Yes,No
+DEMO01191,20,Month-to-month,Fiber optic,87.92,1758.4,Yes,No,Yes
+DEMO01192,12,Month-to-month,DSL,67.88,814.56,No,Yes,No
+DEMO01193,51,One year,Fiber optic,94.24,4806.24,No,Yes,No
+DEMO01194,38,Two year,Fiber optic,62.7,2382.6,Yes,Yes,No
+DEMO01195,46,Month-to-month,Fiber optic,64.87,2984.02,No,Yes,Yes
+DEMO01196,52,One year,Fiber optic,46.55,2420.6,No,No,No
+DEMO01197,71,Month-to-month,DSL,94.41,6703.11,No,Yes,No
+DEMO01198,58,One year,No,51.6,2992.8,No,Yes,No
+DEMO01199,45,One year,DSL,78.39,3527.55,No,Yes,No
