@@ -1,20 +1,26 @@
 # AI Engineering Projects
 
-This repository contains my practical AI Engineering projects.
+This repository contains my Data Science,
+Machine Learning, and AI Engineering projects.
 
 ## Projects
 
-### 2. Customer-Churn-Prediction
+### 1. House Price Prediction
+Predicts house prices using machine learning regression.
 
-Project Title: Customer Churn Prediction
+### 2. Customer Churn Prediction
+Predicts customer churn using classification algorithms.
 
-Objective: Predict whether a customer is likely to discontinue a company's services using historical customer information.
+Models:
+- Logistic Regression
+- Random Forest
+- XGBoost
 
-Business Problem: Customer churn causes revenue loss. By identifying customers at risk of leaving, businesses can develop targeted retention strategies.
-
-Project folder:
-[2_Customer-Churn-Prediction](2_Customer-Churn-Prediction)
-
-## Future Projects
-
-Additional AI Engineering projects will be added progressively.
+## Technologies
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- XGBoost
+- Matplotlib
+- Seaborn
